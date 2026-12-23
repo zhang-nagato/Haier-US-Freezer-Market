@@ -1,0 +1,149 @@
+{
+  "updatedAt": "2026-12-23T02:00:00Z",
+  "nextAutoUpdate": "每周一 09:00 CST (UTC 01:00)",
+  "overview": {
+    "marketTitle": "美国卧式冷柜（Chest Freezer）市场全景",
+    "keyMetrics": [
+      {
+        "label": "监测核心型号",
+        "value": "10 款",
+        "sub": "GE 5 款 + Hotpoint 5 款 (8.8–21.7 ft³)"
+      },
+      {
+        "label": "覆盖主力零售",
+        "value": "4 大渠道",
+        "sub": "Lowe’s · Home Depot · Best Buy · GE 官网"
+      },
+      {
+        "label": "跨渠道竞品样本",
+        "value": "189 SKU",
+        "sub": "HD 115 + BB 47 + Lowe’s 27 核价建档"
+      },
+      {
+        "label": "用户原声样本库",
+        "value": "4,414 条",
+        "sub": "平均评分 4.62 ★（10 款去重评论）"
+      }
+    ],
+    "capacitySegments": [
+      {
+        "tier": "紧凑入门 (<7 ft³)",
+        "sharePct": 34,
+        "typicalPrice": "$159 – $279",
+        "drivers": "公寓/宿舍/小家庭补储，自有品牌 Insignia / Midea / Vissani 价格战激烈",
+        "ourPresence": "非本次大冷柜监测重点"
+      },
+      {
+        "tier": "中容积主流 (7–11 ft³)",
+        "sharePct": 31,
+        "typicalPrice": "$299 – $809",
+        "drivers": "高性价比爆款段；Hotpoint HCM9QWWW ($299.99) 走量核心，GE FCM9/11 主打车库适用与品质溢价",
+        "ourPresence": "4 款主力（HCM9QWWW / HCM9CWCD / FCM9SRWW / FCM11SRWW）"
+      },
+      {
+        "tier": "大容积囤货 (14–18 ft³)",
+        "sharePct": 22,
+        "typicalPrice": "$599 – $989",
+        "drivers": "郊区家庭囤肉、菜园收获、猎物存储；双轨多篮、LED 内灯、高温报警为核心付费点",
+        "ourPresence": "4 款主力（FCM16SLWW / FCM16DLWW / HCM16QWWW / HCM18QWWW）"
+      },
+      {
+        "tier": "超大容积 (20+ ft³)",
+        "sharePct": 13,
+        "typicalPrice": "$799 – $1,299",
+        "drivers": "农场/整牛半牛采购/商业与离网家庭；停电保温能力、ENERGY STAR、盖体密封耐久最受关注",
+        "ourPresence": "2 款旗舰（FCM22DLWW / HCM22QWWW）"
+      }
+    ],
+    "structuralTrends": [
+      {
+        "category": "产品趋势",
+        "title": "Garage-Ready（0°F–110°F 宽温车库适用）成中高端标配",
+        "impact": "高",
+        "detail": "超过 65% 美国卧式冷柜放置于非恒温车库或地下室。GE 全系 FCM 强调 0–110°F 车库测试认证，在夏季高温与冬季严寒地区形成显著溢价锚。"
+      },
+      {
+        "category": "产品趋势",
+        "title": "冷藏/冷冻一键切换（Convertible）驱动差异化增长",
+        "impact": "高",
+        "detail": "Hotpoint HCM 全系支持整柜冷藏/冷冻切换，覆盖自酿啤酒、节庆饮品、蔬果囤放及猎季冷冻切换，在 Lowe’s 获得 4.55–4.73★ 高口碑；竞品 Vissani/Midea/Whirlpool 亦加速跟进。"
+      },
+      {
+        "category": "渠道竞争",
+        "title": "零售商自有品牌下压价格带，8.8–16 ft³ 竞争白热化",
+        "impact": "高",
+        "detail": "Home Depot Vissani（带 Hubspace 智能温控提醒）与 Best Buy Insignia 在中大容积段频繁低价促销，Whirlpool WZCN/WZCC 系列在 $349–$665 区间直接对标 GE 与 Hotpoint。"
+      },
+      {
+        "category": "季节性规律",
+        "title": "Q1 退税补储 + Q3 狩猎/丰收/飓风备灾 + Q4 黑五节庆三峰波动",
+        "impact": "中",
+        "detail": "从 2025–2026 月度台账观察，Q1（1–3 月）、Q3（7–8 月狩猎季前备货）与 10 月（黑五前渠道压货）呈现明显峰值，迷彩款 HCM9CWCD 与猎季高度强相关。"
+      },
+      {
+        "category": "政策与能效",
+        "title": "ENERGY STAR 与 DOE 能效标准趋严，大容积低能耗成卖点",
+        "impact": "中",
+        "detail": "15.7 ft³ 以上机型（FCM16DLWW 277 kWh/年、FCM22DLWW & HCM22QWWW 346 kWh/年）的 ENERGY STAR 认证在电价较高州（加州、东北部）具备显著转化优势。"
+      },
+      {
+        "category": "用户体验",
+        "title": "交付破损、内部收纳分区与高温报警是 VOC 核心分水岭",
+        "impact": "高",
+        "detail": "基于 4,414 条评论洞察：多篮/双轨、LED 内灯、停电长效保温（35–48h）是五星核心驱动；低星集中于配送磕碰、塑料篮轨受力断裂、无声警预期偏差及长边门封结霜。"
+      }
+    ]
+  },
+  "news": [
+    {
+      "id": "mkt-2026-12-21-01",
+      "date": "2026-12-21",
+      "category": "渠道促销",
+      "title": "Home Depot 延续 GE 卧式冷柜年终直降与 Buy More, Save More 多件优惠",
+      "source": "Home Depot 美国站采价监测",
+      "summary": "GE 5 款监测型号在 Home Depot 页面价持续较 Best Buy 低 $18.99，并同步标注多件满减（每单限 6 台），年末清库与节前囤货促销进入收尾窗口。",
+      "link": "https://www.homedepot.com/b/Appliances-Freezers-Chest-Freezers/GE/N-5yc1vZc3nrZlo",
+      "verified": true
+    },
+    {
+      "id": "mkt-2026-12-21-02",
+      "date": "2026-12-20",
+      "category": "渠道促销",
+      "title": "Lowe’s Hotpoint HCM22QWWW 节前促销窗口截至 12 月 23 日",
+      "source": "Lowe’s 美国站商品页快照",
+      "summary": "21.7 ft³ 旗舰冷藏/冷冻双用冷柜 HCM22QWWW 优惠价维持 $799.99（原价 $899），页面标注活动截止 12 月 23 日；HCM9QWWW 稳定在 $299.99 爆款价位。",
+      "link": "https://www.lowes.com/pd/Hotpoint-21-7-Cu-Feet-Manual-Defrost-Chest-Freezer-Convertible-to-Refrigerator-White-ENERGY-STAR-Certified/5014938489",
+      "verified": true
+    },
+    {
+      "id": "mkt-2026-12-21-03",
+      "date": "2026-12-20",
+      "category": "供应链与履约",
+      "title": "Best Buy 局部邮编（55423）GE FCM16SLWW 显示 Backordered 配送排期",
+      "source": "Best Buy 美国站商品页监测",
+      "summary": "15.7 ft³ 畅销款 FCM16SLWW 在部分中西部邮编进入缺货排期状态，提示年末区域仓补货节奏需密切结合在途库存核对。",
+      "link": "https://www.bestbuy.com/product/ge-15-7-cu-ft-chest-freezer-white/J7645SCC7S",
+      "verified": true
+    },
+    {
+      "id": "mkt-2026-12-18-04",
+      "date": "2026-12-18",
+      "category": "竞品动态",
+      "title": "Whirlpool WZCN/WZCC 与 Home Depot Vissani 在 8.8–16 ft³ 区间强化配置对阵",
+      "source": "美国三大渠道规格对阵建档",
+      "summary": "Whirlpool 8.8 ft³ WZCN339TW 在 HD/BB 促销至 $349 区间，16 ft³ WZCC7516TW（双掀盖+冷藏冷冻切换）在 Lowe’s 促销至 $599；Vissani 8.8 ft³ 搭载 Hubspace Wi-Fi 高温提醒切入智能化细分。",
+      "link": "https://www.homedepot.com/b/Appliances-Freezers-Chest-Freezers/N-5yc1vZc3nr",
+      "verified": true
+    },
+    {
+      "id": "mkt-2026-12-18-05",
+      "date": "2026-12-18",
+      "category": "季节性需求",
+      "title": "2025–2026 美国卧式冷柜订单台账显示 Q1/Q3 双峰特征，节后补货节奏需校准",
+      "source": "历史月度订单台账统计",
+      "summary": "10 款监测型号 2025 年累计订单 93,460 台、2026 年台账 89,399 台（12 月未结月），其中 Hotpoint HCM9QWWW 单款年订单超 5.3 万台占总盘逾 58%。",
+      "link": "",
+      "verified": true
+    }
+  ]
+}

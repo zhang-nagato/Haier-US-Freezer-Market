@@ -1,0 +1,252 @@
+[
+  {
+    "key": "lowes-FCM16SLWW",
+    "model": "FCM16SLWW",
+    "channel": "Lowe’s",
+    "url": "https://www.lowes.com/pd/GE-Garage-Ready-15-7-cu-ft-Manual-Defrost-Chest-Freezer-White/1000533557?idExtracted=true&idProductFound=false"
+  },
+  {
+    "key": "homedepot-FCM16SLWW",
+    "model": "FCM16SLWW",
+    "channel": "Home Depot",
+    "url": "https://www.homedepot.com/p/GE-Garage-Ready-15-7-cu-ft-Manual-Defrost-Chest-Freezer-in-White-FCM16SLWW/305143876",
+    "alternate": "https://www.homedepot.com/b/Appliances-Freezers-Chest-Freezers/GE/Garage-Ready-Freezer/Chest/N-5yc1vZc3nrZloZ1z1q1jaZ1z1rft7"
+  },
+  {
+    "key": "bestbuy-FCM16SLWW",
+    "model": "FCM16SLWW",
+    "channel": "Best Buy",
+    "url": "https://www.bestbuy.com/product/ge-15-7-cu-ft-chest-freezer-white/J7645SCC7S"
+  },
+  {
+    "key": "ge-FCM16SLWW",
+    "model": "FCM16SLWW",
+    "channel": "GE 官网",
+    "url": "https://www.geappliances.com/appliance/GE-15-7-Cu-Ft-Manual-Defrost-Chest-Freezer-FCM16SLWW",
+    "alternate": "https://www.geappliances.com/compare/12271/3613"
+  },
+  {
+    "key": "lowes-FCM16DLWW",
+    "model": "FCM16DLWW",
+    "channel": "Lowe’s",
+    "url": "https://www.lowes.com/pd/GE-Garage-Ready-15-7-cu-ft-Manual-Defrost-Chest-Freezer-with-Temperature-Alarm-White-ENERGY-STAR/1000309139?irgwc=1"
+  },
+  {
+    "key": "homedepot-FCM16DLWW",
+    "model": "FCM16DLWW",
+    "channel": "Home Depot",
+    "url": "https://www.homedepot.com/p/GE-Garage-Ready-15-7-cu-ft-Chest-Freezer-in-White-ENERGY-STAR-FCM16DLWW/302372064",
+    "alternate": "https://www.homedepot.com/b/Appliances-Freezers-Chest-Freezers/GE/Garage-Ready-Freezer/Chest/N-5yc1vZc3nrZloZ1z1q1jaZ1z1rft7"
+  },
+  {
+    "key": "bestbuy-FCM16DLWW",
+    "model": "FCM16DLWW",
+    "channel": "Best Buy",
+    "url": "https://www.bestbuy.com/product/ge-15-7-cu-ft-chest-freezer-white/J7645SJTFS"
+  },
+  {
+    "key": "ge-FCM16DLWW",
+    "model": "FCM16DLWW",
+    "channel": "GE 官网",
+    "url": "https://www.geappliances.com/appliance/GE-ENERGY-STAR-15-7-Cu-Ft-Manual-Defrost-Chest-Freezer-FCM16DLWW",
+    "alternate": "https://www.geappliances.com/compare/12271/3613"
+  },
+  {
+    "key": "lowes-FCM22DLWW",
+    "model": "FCM22DLWW",
+    "channel": "Lowe’s",
+    "url": "https://www.lowes.com/pd/GE-21-7-cu-ft-Garage-Ready-Chest-Freezer-White-ENERGY-STAR-Certified/1000309141"
+  },
+  {
+    "key": "homedepot-FCM22DLWW",
+    "model": "FCM22DLWW",
+    "channel": "Home Depot",
+    "url": "https://www.homedepot.com/p/GE-Garage-Ready-21-7-cu-ft-Chest-Freezer-in-White-ENERGY-STAR-FCM22DLWW/302372063",
+    "alternate": "https://www.homedepot.com/b/Appliances-Freezers-Chest-Freezers/GE/Garage-Ready-Freezer/Chest/N-5yc1vZc3nrZloZ1z1q1jaZ1z1rft7"
+  },
+  {
+    "key": "bestbuy-FCM22DLWW",
+    "model": "FCM22DLWW",
+    "channel": "Best Buy",
+    "url": "https://www.bestbuy.com/product/ge-21-7-cu-ft-chest-freezer-white/J7645SJTV2"
+  },
+  {
+    "key": "ge-FCM22DLWW",
+    "model": "FCM22DLWW",
+    "channel": "GE 官网",
+    "url": "https://www.geappliances.com/appliance/GE-ENERGY-STAR-21-7-Cu-Ft-Manual-Defrost-Chest-Freezer-FCM22DLWW"
+  },
+  {
+    "key": "lowes-FCM9SRWW",
+    "model": "FCM9SRWW",
+    "channel": "Lowe’s",
+    "url": "https://www.lowes.com/pd/GE-Garage-Ready-8-8-cu-ft-Garage-Ready-Manual-Defrost-Chest-Freezer-White/5013296079"
+  },
+  {
+    "key": "homedepot-FCM9SRWW",
+    "model": "FCM9SRWW",
+    "channel": "Home Depot",
+    "url": "https://www.homedepot.com/p/GE-Garage-Ready-8-8-cu-ft-Manual-Defrost-Chest-Freezer-in-White-FCM9SRWW/318873466",
+    "alternate": "https://www.homedepot.com/b/Appliances-Freezers-Chest-Freezers/GE/Garage-Ready-Freezer/Chest/N-5yc1vZc3nrZloZ1z1q1jaZ1z1rft7"
+  },
+  {
+    "key": "bestbuy-FCM9SRWW",
+    "model": "FCM9SRWW",
+    "channel": "Best Buy",
+    "url": "https://www.bestbuy.com/product/ge-8-8-cu-ft-chest-freezer-with-manual-defrost-white/J7645S3XQV",
+    "alternate": "https://www.bestbuy.com/site/shop/high-end-chest-freezer"
+  },
+  {
+    "key": "ge-FCM9SRWW",
+    "model": "FCM9SRWW",
+    "channel": "GE 官网",
+    "url": "https://www.geappliances.com/appliance/GE-8-8-Cu-Ft-Manual-Defrost-Chest-Freezer-FCM9SRWW",
+    "alternate": "https://www.geappliances.com/compare/2907/413626"
+  },
+  {
+    "key": "lowes-FCM11SRWW",
+    "model": "FCM11SRWW",
+    "channel": "Lowe’s",
+    "url": "https://www.lowes.com/pd/GE-Garage-Ready-10-7-cu-ft-Garage-Ready-Chest-Freezer-White/5013296089"
+  },
+  {
+    "key": "homedepot-FCM11SRWW",
+    "model": "FCM11SRWW",
+    "channel": "Home Depot",
+    "url": "https://www.homedepot.com/p/GE-Garage-Ready-10-7-cu-ft-Manual-Defrost-Chest-Freezer-in-White-FCM11SRWW/318873512",
+    "alternate": "https://www.homedepot.com/b/Appliances-Freezers-Chest-Freezers/GE/Garage-Ready-Freezer/Chest/N-5yc1vZc3nrZloZ1z1q1jaZ1z1rft7"
+  },
+  {
+    "key": "bestbuy-FCM11SRWW",
+    "model": "FCM11SRWW",
+    "channel": "Best Buy",
+    "url": "https://www.bestbuy.com/product/ge-10-7-cu-ft-chest-freezer-with-manual-defrost-white/J7645S3XQG",
+    "alternate": "https://www.bestbuy.com/product/ge-10-7-cu-ft-chest-freezer-with-manual-defrost-white/J7645S3XQG?intsrc=CATF_21610"
+  },
+  {
+    "key": "ge-FCM11SRWW",
+    "model": "FCM11SRWW",
+    "channel": "GE 官网",
+    "url": "https://www.geappliances.com/appliance/GE-10-7-Cu-Ft-Manual-Defrost-Chest-Freezer-FCM11SRWW"
+  },
+  {
+    "key": "lowes-HCM9QWWW",
+    "model": "HCM9QWWW",
+    "channel": "Lowe’s",
+    "url": "https://www.lowes.com/pd/Hotpoint-8-8-cu-ft-Chest-Freezer-Convertible-to-Refrigerator-White/5014938527"
+  },
+  {
+    "key": "homedepot-HCM9QWWW",
+    "model": "HCM9QWWW",
+    "channel": "Home Depot",
+    "url": "https://www.homedepot.com/s/HCM9QWWW"
+  },
+  {
+    "key": "bestbuy-HCM9QWWW",
+    "model": "HCM9QWWW",
+    "channel": "Best Buy",
+    "url": "https://www.bestbuy.com/site/searchpage.jsp?st=HCM9QWWW"
+  },
+  {
+    "key": "ge-HCM9QWWW",
+    "model": "HCM9QWWW",
+    "channel": "GE 官网",
+    "url": "https://products.geappliances.com/appliance/hotpoint-specs/HCM9QWWW"
+  },
+  {
+    "key": "lowes-HCM9CWCD",
+    "model": "HCM9CWCD",
+    "channel": "Lowe’s",
+    "url": "https://www.lowes.com/pd/Hotpoint-8-8-cu-ft-Manual-Defrost-Chest-Freezer-Convertible-To-Refrigerator-Camoflauge/5014938521"
+  },
+  {
+    "key": "homedepot-HCM9CWCD",
+    "model": "HCM9CWCD",
+    "channel": "Home Depot",
+    "url": "https://www.homedepot.com/s/HCM9CWCD"
+  },
+  {
+    "key": "bestbuy-HCM9CWCD",
+    "model": "HCM9CWCD",
+    "channel": "Best Buy",
+    "url": "https://www.bestbuy.com/site/searchpage.jsp?st=HCM9CWCD"
+  },
+  {
+    "key": "ge-HCM9CWCD",
+    "model": "HCM9CWCD",
+    "channel": "GE 官网",
+    "url": "https://products.geappliances.com/appliance/hotpoint-specs/HCM9CWCD"
+  },
+  {
+    "key": "lowes-HCM16QWWW",
+    "model": "HCM16QWWW",
+    "channel": "Lowe’s",
+    "url": "https://www.lowes.com/pd/Hotpoint-15-7-Cu-Feet-Manual-Defrost-Chest-Freezer-Convertible-to-Refrigerator-White/5014938477"
+  },
+  {
+    "key": "homedepot-HCM16QWWW",
+    "model": "HCM16QWWW",
+    "channel": "Home Depot",
+    "url": "https://www.homedepot.com/s/HCM16QWWW"
+  },
+  {
+    "key": "bestbuy-HCM16QWWW",
+    "model": "HCM16QWWW",
+    "channel": "Best Buy",
+    "url": "https://www.bestbuy.com/site/searchpage.jsp?st=HCM16QWWW"
+  },
+  {
+    "key": "ge-HCM16QWWW",
+    "model": "HCM16QWWW",
+    "channel": "GE 官网",
+    "url": "https://products.geappliances.com/appliance/hotpoint-specs/HCM16QWWW"
+  },
+  {
+    "key": "lowes-HCM18QWWW",
+    "model": "HCM18QWWW",
+    "channel": "Lowe’s",
+    "url": "https://www.lowes.com/pd/Hotpoint-17-9-Cu-Feet-Manual-Defrost-Chest-Freezer-Convertible-to-Refrigerator-White/5014938535"
+  },
+  {
+    "key": "homedepot-HCM18QWWW",
+    "model": "HCM18QWWW",
+    "channel": "Home Depot",
+    "url": "https://www.homedepot.com/s/HCM18QWWW"
+  },
+  {
+    "key": "bestbuy-HCM18QWWW",
+    "model": "HCM18QWWW",
+    "channel": "Best Buy",
+    "url": "https://www.bestbuy.com/site/searchpage.jsp?st=HCM18QWWW"
+  },
+  {
+    "key": "ge-HCM18QWWW",
+    "model": "HCM18QWWW",
+    "channel": "GE 官网",
+    "url": "https://products.geappliances.com/appliance/hotpoint-specs/HCM18QWWW"
+  },
+  {
+    "key": "lowes-HCM22QWWW",
+    "model": "HCM22QWWW",
+    "channel": "Lowe’s",
+    "url": "https://www.lowes.com/pd/Hotpoint-21-7-Cu-Feet-Manual-Defrost-Chest-Freezer-Convertible-to-Refrigerator-White-ENERGY-STAR-Certified/5014938489"
+  },
+  {
+    "key": "homedepot-HCM22QWWW",
+    "model": "HCM22QWWW",
+    "channel": "Home Depot",
+    "url": "https://www.homedepot.com/s/HCM22QWWW"
+  },
+  {
+    "key": "bestbuy-HCM22QWWW",
+    "model": "HCM22QWWW",
+    "channel": "Best Buy",
+    "url": "https://www.bestbuy.com/site/searchpage.jsp?st=HCM22QWWW"
+  },
+  {
+    "key": "ge-HCM22QWWW",
+    "model": "HCM22QWWW",
+    "channel": "GE 官网",
+    "url": "https://products.geappliances.com/appliance/hotpoint-specs/HCM22QWWW"
+  }
+]

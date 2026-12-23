@@ -1,0 +1,89 @@
+name: Weekly Auto-Scrape & Publish (Monday 09:00 CST)
+
+on:
+  schedule:
+    # Every Monday at 09:00 AM Beijing Time (Asia/Shanghai, UTC+8) = 01:00 UTC Monday
+    - cron: "0 1 * * 1"
+  workflow_dispatch:
+    inputs:
+      force_scrape:
+        description: "强制重新抓取本周数据（覆盖本周已自动采集批次）"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages-and-data"
+  cancel-in-progress: false
+
+jobs:
+  scrape-and-update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install scraper dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests beautifulsoup4 playwright
+          playwright install chromium
+
+      - name: Run weekly scraper (Quotes, Products, Channels, US Market News)
+        env:
+          FORCE_SCRAPE: ${{ github.event.inputs.force_scrape == 'true' && '1' || '0' }}
+          BESTBUY_API_KEY: ${{ secrets.BESTBUY_API_KEY }}
+        run: python scripts/weekly_scraper.py
+
+      - name: Ingest any uploaded Excel/CSV files in uploads/
+        run: python scripts/ingest_uploads.py
+
+      - name: Validate public datasets
+        run: python scripts/validate_data.py
+
+      - name: Commit updated data back to main
+        run: |
+          git config user.name "Haier Freezer Market Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/ uploads/
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "chore(weekly): auto-update US freezer quotes, channels, products & market intel ($(TZ=Asia/Shanghai date +%Y-%m-%d))"
+            git push
+          fi
+
+  deploy-pages:
+    needs: scrape-and-update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v4
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload static site artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

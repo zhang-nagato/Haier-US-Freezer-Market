@@ -1,0 +1,2193 @@
+{
+  "updatedAt": "2026-12-23T02:00:00Z",
+  "models": [
+    {
+      "model": "FCM9SRWW",
+      "brand": "GE",
+      "series": "GE Garage-Ready Chest Freezer",
+      "capacityCuFt": 8.8,
+      "capacityTier": "紧凑型 (<10 ft³)",
+      "msrp": 699.0,
+      "channels": [
+        "Lowe's",
+        "Home Depot",
+        "Best Buy"
+      ],
+      "channelItem": "",
+      "image": "assets/products/FCM9SRWW.jpg",
+      "sellingPoints": "2塑料篮、LED、红高温灯、无锁、非ES、铝内胆、车库0–110°F",
+      "specs": {
+        "dimensions": "37 × 24 × 33.38 in",
+        "energyStar": "否",
+        "annualKwh": "220",
+        "interiorLight": "LED",
+        "baskets": "2",
+        "basketMaterial": "塑料",
+        "divider": "",
+        "tempAlarm": "红色高温指示灯（>23°F）",
+        "powerIndicator": "是",
+        "doorLock": "否",
+        "tempControl": "外置旋钮 1–7",
+        "liner": "纹理铝内胆 / Textured Aluminum",
+        "defrost": "手动",
+        "convertible": "否",
+        "balancedLid": "有",
+        "casters": "无",
+        "warranty": "1年有限保修",
+        "powerOutageHold": "48h",
+        "garageReady": "0–110°F 车库适用"
+      },
+      "voc": {
+        "date": "2026-11-12",
+        "totalReviews": 412,
+        "lowStarCount": 29,
+        "rating": 4.6,
+        "sampleChannels": "Lowe's / HD / BB / GE",
+        "starDistribution": [
+          18,
+          5,
+          6,
+          66,
+          317
+        ],
+        "buyingDrivers": "占地紧凑、车库 0–110°F 适用、LED 内灯与 2 滑篮实用、绿电源灯/红高温灯安心、平衡盖可自撑。",
+        "painPoints": "早期不制冷与售后改约，部分用户提及食损。",
+        "actionFocus": "排查早期失效批次，梳理换机及维修路径。",
+        "featureMentions": [
+          {
+            "feature": "温度控制",
+            "mentions": 17,
+            "lowStar": 6
+          },
+          {
+            "feature": "渠道",
+            "mentions": 15,
+            "lowStar": 6
+          },
+          {
+            "feature": "内灯",
+            "mentions": 15,
+            "lowStar": 2
+          },
+          {
+            "feature": "食品框数量",
+            "mentions": 9,
+            "lowStar": 2
+          },
+          {
+            "feature": "除霜方式",
+            "mentions": 6,
+            "lowStar": 0
+          },
+          {
+            "feature": "电源指示灯",
+            "mentions": 5,
+            "lowStar": 1
+          },
+          {
+            "feature": "温度报警",
+            "mentions": 4,
+            "lowStar": 2
+          },
+          {
+            "feature": "平衡盖",
+            "mentions": 3,
+            "lowStar": 0
+          },
+          {
+            "feature": "保修",
+            "mentions": 3,
+            "lowStar": 3
+          },
+          {
+            "feature": "断电保温(h)",
+            "mentions": 3,
+            "lowStar": 0
+          }
+        ]
+      },
+      "orderTotals": {
+        "2025": 3224,
+        "2026": 2356
+      },
+      "links": {
+        "Lowe’s": "https://www.lowes.com/pd/GE-Garage-Ready-8-8-cu-ft-Garage-Ready-Manual-Defrost-Chest-Freezer-White/5013296079",
+        "Home Depot": "https://www.homedepot.com/p/GE-Garage-Ready-8-8-cu-ft-Manual-Defrost-Chest-Freezer-in-White-FCM9SRWW/318873466",
+        "Best Buy": "https://www.bestbuy.com/product/ge-8-8-cu-ft-chest-freezer-with-manual-defrost-white/J7645S3XQV",
+        "GE 官网": "https://www.geappliances.com/appliance/GE-8-8-Cu-Ft-Manual-Defrost-Chest-Freezer-FCM9SRWW"
+      },
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "model": "FCM11SRWW",
+      "brand": "GE",
+      "series": "GE Garage-Ready Chest Freezer",
+      "capacityCuFt": 10.7,
+      "capacityTier": "中型 (10–14 ft³)",
+      "msrp": 899.0,
+      "channels": [
+        "Lowe's",
+        "Home Depot",
+        "Best Buy"
+      ],
+      "channelItem": "",
+      "image": "assets/products/FCM11SRWW.jpg",
+      "sellingPoints": "2塑料篮、LED、红高温灯(声警待核)、无锁、非ES、铝内胆",
+      "specs": {
+        "dimensions": "43.75 × 24 × 33.38 in",
+        "energyStar": "否",
+        "annualKwh": "245",
+        "interiorLight": "LED",
+        "baskets": "2",
+        "basketMaterial": "塑料",
+        "divider": "",
+        "tempAlarm": "红色高温指示灯（>23°F）",
+        "powerIndicator": "是",
+        "doorLock": "否",
+        "tempControl": "外置旋钮 1–7",
+        "liner": "压纹铝内胆",
+        "defrost": "手动",
+        "convertible": "否",
+        "balancedLid": "有",
+        "casters": "0",
+        "warranty": "1年有限保修",
+        "powerOutageHold": "48h",
+        "garageReady": "0–110°F 车库适用"
+      },
+      "voc": {
+        "date": "2026-11-12",
+        "totalReviews": 316,
+        "lowStarCount": 24,
+        "rating": 4.65,
+        "sampleChannels": "Lowe's / HD / BB / GE",
+        "starDistribution": [
+          9,
+          4,
+          11,
+          40,
+          252
+        ],
+        "buyingDrivers": "小占地增储量（四分之一牛/菜园/空巢缩容），LED 内灯（39 明确）、2 篮（21 明确）、电源灯（16 明确）与车库适用获高频肯定。",
+        "painPoints": "原配浅篮和分区不足，温度不达标或结霜。",
+        "actionFocus": "验证满载温度，补充分区图和加购篮信息。",
+        "featureMentions": [
+          {
+            "feature": "渠道",
+            "mentions": 41,
+            "lowStar": 4
+          },
+          {
+            "feature": "内灯",
+            "mentions": 39,
+            "lowStar": 0
+          },
+          {
+            "feature": "温度控制",
+            "mentions": 30,
+            "lowStar": 6
+          },
+          {
+            "feature": "食品框数量",
+            "mentions": 21,
+            "lowStar": 0
+          },
+          {
+            "feature": "电源指示灯",
+            "mentions": 16,
+            "lowStar": 0
+          },
+          {
+            "feature": "温度报警",
+            "mentions": 10,
+            "lowStar": 0
+          },
+          {
+            "feature": "除霜方式",
+            "mentions": 9,
+            "lowStar": 2
+          },
+          {
+            "feature": "内胆材质",
+            "mentions": 7,
+            "lowStar": 0
+          },
+          {
+            "feature": "隔断",
+            "mentions": 5,
+            "lowStar": 0
+          },
+          {
+            "feature": "脚轮",
+            "mentions": 3,
+            "lowStar": 0
+          }
+        ]
+      },
+      "orderTotals": {
+        "2025": 4200,
+        "2026": 3360
+      },
+      "links": {
+        "Lowe’s": "https://www.lowes.com/pd/GE-Garage-Ready-10-7-cu-ft-Garage-Ready-Chest-Freezer-White/5013296089",
+        "Home Depot": "https://www.homedepot.com/p/GE-Garage-Ready-10-7-cu-ft-Manual-Defrost-Chest-Freezer-in-White-FCM11SRWW/318873512",
+        "Best Buy": "https://www.bestbuy.com/product/ge-10-7-cu-ft-chest-freezer-with-manual-defrost-white/J7645S3XQG",
+        "GE 官网": "https://www.geappliances.com/appliance/GE-10-7-Cu-Ft-Manual-Defrost-Chest-Freezer-FCM11SRWW"
+      },
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "model": "FCM16SLWW",
+      "brand": "GE",
+      "series": "GE Garage-Ready Chest Freezer",
+      "capacityCuFt": 15.7,
+      "capacityTier": "大型 (15–18 ft³)",
+      "msrp": 999.0,
+      "channels": [
+        "Lowe's",
+        "Home Depot",
+        "Best Buy"
+      ],
+      "channelItem": "",
+      "image": "assets/products/FCM16SLWW.jpg",
+      "sellingPoints": "2篮单层(PDF误标4篮)、LED、门锁、无声警、非ES、铝内胆",
+      "specs": {
+        "dimensions": "65 × 28.5 × 33.38 in",
+        "energyStar": "否",
+        "annualKwh": "308",
+        "interiorLight": "LED",
+        "baskets": "2",
+        "basketMaterial": "塑料",
+        "divider": "",
+        "tempAlarm": "高温指示灯；规格表 Temperature Alarm=No",
+        "powerIndicator": "是",
+        "doorLock": "是",
+        "tempControl": "机械式",
+        "liner": "纹理铝内胆 / Textured Aluminum",
+        "defrost": "手动",
+        "convertible": "是",
+        "balancedLid": "有",
+        "casters": "",
+        "warranty": "1年有限保修",
+        "powerOutageHold": "48",
+        "garageReady": "0–110°F 车库适用"
+      },
+      "voc": {
+        "date": "2026-11-12",
+        "totalReviews": 828,
+        "lowStarCount": 70,
+        "rating": 4.59,
+        "sampleChannels": "Lowe's / HD / BB / GE / CA",
+        "starDistribution": [
+          39,
+          7,
+          24,
+          117,
+          641
+        ],
+        "buyingDrivers": "15.7 大容量囤肉/猎物价值突出，带门锁（14 明确）与 LED 内灯（16 明确），低噪反馈多。",
+        "painPoints": "制冷失效、无声警和 2 篮与 4 篮的预期落差。",
+        "actionFocus": "修订渠道篮数及报警说明，跟进售后维修成本。",
+        "featureMentions": [
+          {
+            "feature": "食品框数量",
+            "mentions": 26,
+            "lowStar": 4
+          },
+          {
+            "feature": "渠道",
+            "mentions": 24,
+            "lowStar": 12
+          },
+          {
+            "feature": "温度报警",
+            "mentions": 20,
+            "lowStar": 10
+          },
+          {
+            "feature": "内灯",
+            "mentions": 16,
+            "lowStar": 1
+          },
+          {
+            "feature": "平衡盖",
+            "mentions": 15,
+            "lowStar": 3
+          },
+          {
+            "feature": "门锁",
+            "mentions": 14,
+            "lowStar": 0
+          },
+          {
+            "feature": "温度控制",
+            "mentions": 13,
+            "lowStar": 6
+          },
+          {
+            "feature": "除霜方式",
+            "mentions": 11,
+            "lowStar": 1
+          },
+          {
+            "feature": "电源指示灯",
+            "mentions": 9,
+            "lowStar": 0
+          },
+          {
+            "feature": "保修",
+            "mentions": 8,
+            "lowStar": 7
+          }
+        ]
+      },
+      "orderTotals": {
+        "2025": 2419,
+        "2026": 2124
+      },
+      "links": {
+        "Lowe’s": "https://www.lowes.com/pd/GE-Garage-Ready-15-7-cu-ft-Manual-Defrost-Chest-Freezer-White/1000533557?idExtracted=true&idProductFound=false",
+        "Home Depot": "https://www.homedepot.com/p/GE-Garage-Ready-15-7-cu-ft-Manual-Defrost-Chest-Freezer-in-White-FCM16SLWW/305143876",
+        "Best Buy": "https://www.bestbuy.com/product/ge-15-7-cu-ft-chest-freezer-white/J7645SCC7S",
+        "GE 官网": "https://www.geappliances.com/appliance/GE-15-7-Cu-Ft-Manual-Defrost-Chest-Freezer-FCM16SLWW"
+      },
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "model": "FCM16DLWW",
+      "brand": "GE",
+      "series": "GE Garage-Ready Chest Freezer",
+      "capacityCuFt": 15.7,
+      "capacityTier": "大型 (15–18 ft³)",
+      "msrp": 1099.0,
+      "channels": [
+        "Lowe's",
+        "Home Depot",
+        "Best Buy"
+      ],
+      "channelItem": "",
+      "image": "assets/products/FCM16DLWW.jpg",
+      "sellingPoints": "4篮双轨、LED、门锁、有声高温报警、ENERGY STAR",
+      "specs": {
+        "dimensions": "65 × 28.5 × 33.38 in",
+        "energyStar": "是",
+        "annualKwh": "277",
+        "interiorLight": "LED",
+        "baskets": "4",
+        "basketMaterial": "塑料",
+        "divider": "",
+        "tempAlarm": "声响报警+指示灯",
+        "powerIndicator": "是",
+        "doorLock": "是",
+        "tempControl": "机械式",
+        "liner": "纹理铝内胆 / Textured Aluminum",
+        "defrost": "手动",
+        "convertible": "否",
+        "balancedLid": "有",
+        "casters": "0",
+        "warranty": "1年有限保修",
+        "powerOutageHold": "48",
+        "garageReady": "0–110°F 车库适用"
+      },
+      "voc": {
+        "date": "2026-11-12",
+        "totalReviews": 862,
+        "lowStarCount": 91,
+        "rating": 4.53,
+        "sampleChannels": "Lowe's / HD / BB / GE",
+        "starDistribution": [
+          39,
+          21,
+          31,
+          120,
+          651
+        ],
+        "buyingDrivers": "4 篮双轨（36 明确）、ENERGY STAR（277 kWh/年）、LED 内灯（26 明确）与高温报警曾成功挽救多起潜在食损。",
+        "painPoints": "塑料支轨易损，后封及铰链附近结霜，部分用户反映失效。",
+        "actionFocus": "安排篮轨负载和密封试验，区分运输与结构问题。",
+        "featureMentions": [
+          {
+            "feature": "渠道",
+            "mentions": 44,
+            "lowStar": 24
+          },
+          {
+            "feature": "食品框数量",
+            "mentions": 36,
+            "lowStar": 2
+          },
+          {
+            "feature": "温度报警",
+            "mentions": 34,
+            "lowStar": 11
+          },
+          {
+            "feature": "内灯",
+            "mentions": 26,
+            "lowStar": 0
+          },
+          {
+            "feature": "温度控制",
+            "mentions": 23,
+            "lowStar": 8
+          },
+          {
+            "feature": "平衡盖",
+            "mentions": 21,
+            "lowStar": 3
+          },
+          {
+            "feature": "电源指示灯",
+            "mentions": 17,
+            "lowStar": 2
+          },
+          {
+            "feature": "除霜方式",
+            "mentions": 9,
+            "lowStar": 4
+          },
+          {
+            "feature": "门锁",
+            "mentions": 9,
+            "lowStar": 1
+          },
+          {
+            "feature": "保修",
+            "mentions": 8,
+            "lowStar": 8
+          }
+        ]
+      },
+      "orderTotals": {
+        "2025": 2950,
+        "2026": 2419
+      },
+      "links": {
+        "Lowe’s": "https://www.lowes.com/pd/GE-Garage-Ready-15-7-cu-ft-Manual-Defrost-Chest-Freezer-with-Temperature-Alarm-White-ENERGY-STAR/1000309139?irgwc=1",
+        "Home Depot": "https://www.homedepot.com/p/GE-Garage-Ready-15-7-cu-ft-Chest-Freezer-in-White-ENERGY-STAR-FCM16DLWW/302372064",
+        "Best Buy": "https://www.bestbuy.com/product/ge-15-7-cu-ft-chest-freezer-white/J7645SJTFS",
+        "GE 官网": "https://www.geappliances.com/appliance/GE-ENERGY-STAR-15-7-Cu-Ft-Manual-Defrost-Chest-Freezer-FCM16DLWW"
+      },
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "model": "FCM22DLWW",
+      "brand": "GE",
+      "series": "GE Garage-Ready Chest Freezer",
+      "capacityCuFt": 21.7,
+      "capacityTier": "超大型 (20+ ft³)",
+      "msrp": 1299.0,
+      "channels": [
+        "Lowe's",
+        "Home Depot",
+        "Best Buy"
+      ],
+      "channelItem": "",
+      "image": "assets/products/FCM22DLWW.jpg",
+      "sellingPoints": "5篮双轨+2长2短隔板、LED、门锁、有声高温报警、ES",
+      "specs": {
+        "dimensions": "73.25 × 33 × 33.38 in",
+        "energyStar": "是",
+        "annualKwh": "346",
+        "interiorLight": "LED",
+        "baskets": "5",
+        "basketMaterial": "塑料",
+        "divider": "4 个可调整隔断",
+        "tempAlarm": "声响报警+指示灯",
+        "powerIndicator": "是",
+        "doorLock": "是",
+        "tempControl": "机械式",
+        "liner": "压纹铝内胆",
+        "defrost": "手动",
+        "convertible": "否",
+        "balancedLid": "有",
+        "casters": "",
+        "warranty": "1年有限保修",
+        "powerOutageHold": "48",
+        "garageReady": "0–110°F 车库适用"
+      },
+      "voc": {
+        "date": "2026-11-12",
+        "totalReviews": 885,
+        "lowStarCount": 94,
+        "rating": 4.54,
+        "sampleChannels": "Lowe's / HD / BB / GE / CA",
+        "starDistribution": [
+          56,
+          11,
+          27,
+          96,
+          695
+        ],
+        "buyingDrivers": "超大容积（整头/半头牛刚需）、5 篮双轨（31 明确）+ 2 长 2 短底部隔板（39 明确）、LED 内灯（21 明确）、ENERGY STAR（346 kWh/年）、真实停电保温个案出色（35h 末温 +5°F；误拔约 48h 保冷）。",
+        "painPoints": "长边门封缝隙、篮轨支撑销断裂、上盖支撑不足。",
+        "actionFocus": "优先验证盖体平整度、门封及支撑耐久，核对备件可维修性。",
+        "featureMentions": [
+          {
+            "feature": "渠道",
+            "mentions": 56,
+            "lowStar": 35
+          },
+          {
+            "feature": "隔断",
+            "mentions": 39,
+            "lowStar": 1
+          },
+          {
+            "feature": "温度报警",
+            "mentions": 32,
+            "lowStar": 16
+          },
+          {
+            "feature": "食品框数量",
+            "mentions": 31,
+            "lowStar": 2
+          },
+          {
+            "feature": "温度控制",
+            "mentions": 23,
+            "lowStar": 13
+          },
+          {
+            "feature": "内灯",
+            "mentions": 21,
+            "lowStar": 0
+          },
+          {
+            "feature": "平衡盖",
+            "mentions": 18,
+            "lowStar": 9
+          },
+          {
+            "feature": "保修",
+            "mentions": 15,
+            "lowStar": 13
+          },
+          {
+            "feature": "门锁",
+            "mentions": 13,
+            "lowStar": 3
+          },
+          {
+            "feature": "除霜方式",
+            "mentions": 7,
+            "lowStar": 1
+          }
+        ]
+      },
+      "orderTotals": {
+        "2025": 4598,
+        "2026": 5434
+      },
+      "links": {
+        "Lowe’s": "https://www.lowes.com/pd/GE-21-7-cu-ft-Garage-Ready-Chest-Freezer-White-ENERGY-STAR-Certified/1000309141",
+        "Home Depot": "https://www.homedepot.com/p/GE-Garage-Ready-21-7-cu-ft-Chest-Freezer-in-White-ENERGY-STAR-FCM22DLWW/302372063",
+        "Best Buy": "https://www.bestbuy.com/product/ge-21-7-cu-ft-chest-freezer-white/J7645SJTV2",
+        "GE 官网": "https://www.geappliances.com/appliance/GE-ENERGY-STAR-21-7-Cu-Ft-Manual-Defrost-Chest-Freezer-FCM22DLWW"
+      },
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "model": "HCM9QWWW",
+      "brand": "Hotpoint",
+      "series": "Hotpoint Convertible Chest Freezer",
+      "capacityCuFt": 8.8,
+      "capacityTier": "紧凑型 (<10 ft³)",
+      "msrp": 349.0,
+      "channels": [
+        "Lowe's"
+      ],
+      "channelItem": "#5691932",
+      "image": "assets/products/HCM9QWWW.jpg",
+      "sellingPoints": "冷藏/冷冻切换、3金属丝篮、LED、门锁、无温警、非ES",
+      "specs": {
+        "dimensions": "37 × 24 × 33.27 in",
+        "energyStar": "否",
+        "annualKwh": "",
+        "interiorLight": "LED",
+        "baskets": "3",
+        "basketMaterial": "",
+        "divider": "",
+        "tempAlarm": "无",
+        "powerIndicator": "是",
+        "doorLock": "是",
+        "tempControl": "外置机械旋钮",
+        "liner": "白色内胆",
+        "defrost": "手动",
+        "convertible": "是",
+        "balancedLid": "有",
+        "casters": "无",
+        "warranty": "1年有限保修",
+        "powerOutageHold": "24h",
+        "garageReady": "室内/标准环境（详见规格页）"
+      },
+      "voc": {
+        "date": "2026-11-12",
+        "totalReviews": 720,
+        "lowStarCount": 50,
+        "rating": 4.68,
+        "sampleChannels": "Lowe's 原生",
+        "starDistribution": [
+          24,
+          11,
+          15,
+          72,
+          598
+        ],
+        "buyingDrivers": "占地小性价比高、冷藏/冷冻一机切换（用于自酿啤酒、蔬菜、面团）、3 个乙烯基涂层金属丝篮 + LED 内灯（15 高星）+ 门锁 + 前排水塞。",
+        "painPoints": "配送破损集中，另有冷藏模式温差与电源线长度反馈。",
+        "actionFocus": "区分配送损伤与出厂问题，实测上下层温差。",
+        "featureMentions": [
+          {
+            "feature": "渠道",
+            "mentions": 29,
+            "lowStar": 20
+          },
+          {
+            "feature": "食品框数量",
+            "mentions": 10,
+            "lowStar": 2
+          },
+          {
+            "feature": "内灯",
+            "mentions": 8,
+            "lowStar": 1
+          },
+          {
+            "feature": "温度控制",
+            "mentions": 8,
+            "lowStar": 3
+          },
+          {
+            "feature": "冷藏/冷冻切换",
+            "mentions": 6,
+            "lowStar": 2
+          },
+          {
+            "feature": "保修",
+            "mentions": 5,
+            "lowStar": 3
+          },
+          {
+            "feature": "除霜方式",
+            "mentions": 4,
+            "lowStar": 0
+          },
+          {
+            "feature": "门锁",
+            "mentions": 4,
+            "lowStar": 0
+          },
+          {
+            "feature": "电源指示灯",
+            "mentions": 1,
+            "lowStar": 0
+          },
+          {
+            "feature": "食品框材质",
+            "mentions": 1,
+            "lowStar": 0
+          }
+        ]
+      },
+      "orderTotals": {
+        "2025": 53088,
+        "2026": 54168
+      },
+      "links": {
+        "Lowe’s": "https://www.lowes.com/pd/Hotpoint-8-8-cu-ft-Chest-Freezer-Convertible-to-Refrigerator-White/5014938527",
+        "Home Depot": "https://www.homedepot.com/s/HCM9QWWW",
+        "Best Buy": "https://www.bestbuy.com/site/searchpage.jsp?st=HCM9QWWW",
+        "GE 官网": "https://products.geappliances.com/appliance/hotpoint-specs/HCM9QWWW"
+      },
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "model": "HCM9CWCD",
+      "brand": "Hotpoint",
+      "series": "Hotpoint Convertible Chest Freezer",
+      "capacityCuFt": 8.8,
+      "capacityTier": "紧凑型 (<10 ft³)",
+      "msrp": 449.0,
+      "channels": [
+        "Lowe's"
+      ],
+      "channelItem": "#5691935",
+      "image": "assets/products/HCM9CWCD.jpg",
+      "sellingPoints": "迷彩外观、冷藏/冷冻切换、3金属丝篮、LED、门锁、非ES",
+      "specs": {
+        "dimensions": "37 × 24 × 33.27 in",
+        "energyStar": "否",
+        "annualKwh": "",
+        "interiorLight": "LED",
+        "baskets": "3",
+        "basketMaterial": "",
+        "divider": "",
+        "tempAlarm": "无",
+        "powerIndicator": "是",
+        "doorLock": "是",
+        "tempControl": "外置机械旋钮",
+        "liner": "白色内胆",
+        "defrost": "手动",
+        "convertible": "是",
+        "balancedLid": "有",
+        "casters": "无",
+        "warranty": "1年有限保修",
+        "powerOutageHold": "24h",
+        "garageReady": "室内/标准环境（详见规格页）"
+      },
+      "voc": {
+        "date": "2026-11-12",
+        "totalReviews": 102,
+        "lowStarCount": 7,
+        "rating": 4.73,
+        "sampleChannels": "Lowe's 原生",
+        "starDistribution": [
+          2,
+          3,
+          2,
+          7,
+          88
+        ],
+        "buyingDrivers": "迷彩外观是核心购买动机（13 高星），高度契合美国狩猎家庭（存麋鹿/鹿肉）、冰淇淋桶/员工福利及冰浴槽改装；3 金属丝篮 + LED + 门锁 + 双用途获好评。",
+        "painPoints": "迷彩贴膜气泡、运输损伤、疑似制冷失效。",
+        "actionFocus": "补充贴膜检验及到货检查项，核实包装防护。",
+        "featureMentions": [
+          {
+            "feature": "渠道",
+            "mentions": 10,
+            "lowStar": 2
+          },
+          {
+            "feature": "内灯",
+            "mentions": 4,
+            "lowStar": 0
+          },
+          {
+            "feature": "食品框数量",
+            "mentions": 3,
+            "lowStar": 0
+          },
+          {
+            "feature": "温度控制",
+            "mentions": 2,
+            "lowStar": 1
+          },
+          {
+            "feature": "除霜方式",
+            "mentions": 2,
+            "lowStar": 0
+          },
+          {
+            "feature": "冷藏/冷冻切换",
+            "mentions": 2,
+            "lowStar": 0
+          },
+          {
+            "feature": "门锁",
+            "mentions": 1,
+            "lowStar": 0
+          },
+          {
+            "feature": "食品框材质",
+            "mentions": 1,
+            "lowStar": 0
+          }
+        ]
+      },
+      "orderTotals": {
+        "2025": 8869,
+        "2026": 10736
+      },
+      "links": {
+        "Lowe’s": "https://www.lowes.com/pd/Hotpoint-8-8-cu-ft-Manual-Defrost-Chest-Freezer-Convertible-To-Refrigerator-Camoflauge/5014938521",
+        "Home Depot": "https://www.homedepot.com/s/HCM9CWCD",
+        "Best Buy": "https://www.bestbuy.com/site/searchpage.jsp?st=HCM9CWCD",
+        "GE 官网": "https://products.geappliances.com/appliance/hotpoint-specs/HCM9CWCD"
+      },
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "model": "HCM16QWWW",
+      "brand": "Hotpoint",
+      "series": "Hotpoint Convertible Chest Freezer",
+      "capacityCuFt": 15.7,
+      "capacityTier": "大型 (15–18 ft³)",
+      "msrp": 699.0,
+      "channels": [
+        "Lowe's"
+      ],
+      "channelItem": "#5691937",
+      "image": "assets/products/HCM16QWWW.jpg",
+      "sellingPoints": "冷藏/冷冻切换、2篮、LED、门锁、红高温灯、非ES、非车库标",
+      "specs": {
+        "dimensions": "65 × 28.5 × 33.3 in",
+        "energyStar": "否",
+        "annualKwh": "",
+        "interiorLight": "LED",
+        "baskets": "2",
+        "basketMaterial": "",
+        "divider": "",
+        "tempAlarm": "高温指示灯；规格表 Temperature Alarm=No",
+        "powerIndicator": "是",
+        "doorLock": "是",
+        "tempControl": "机械式",
+        "liner": "白色内胆",
+        "defrost": "手动",
+        "convertible": "是",
+        "balancedLid": "有",
+        "casters": "0",
+        "warranty": "1年有限保修",
+        "powerOutageHold": "",
+        "garageReady": "室内/标准环境（详见规格页）"
+      },
+      "voc": {
+        "date": "2026-11-12",
+        "totalReviews": 55,
+        "lowStarCount": 5,
+        "rating": 4.55,
+        "sampleChannels": "Lowe's 原生",
+        "starDistribution": [
+          4,
+          1,
+          0,
+          6,
+          44
+        ],
+        "buyingDrivers": "低柜沿 + 宽腔体极大便利大块烟熏肉/屠宰食材/冰淇淋桶存取与伸手够底；性价比高、运行安静；门店现货与次日急送挽救旧柜突发故障食材。",
+        "painPoints": "配送和开箱服务边界、属性预期偏差。",
+        "actionFocus": "明确渠道配送服务范围和产品深度。",
+        "featureMentions": [
+          {
+            "feature": "渠道",
+            "mentions": 20,
+            "lowStar": 3
+          }
+        ]
+      },
+      "orderTotals": {
+        "2025": 1473,
+        "2026": 290
+      },
+      "links": {
+        "Lowe’s": "https://www.lowes.com/pd/Hotpoint-15-7-Cu-Feet-Manual-Defrost-Chest-Freezer-Convertible-to-Refrigerator-White/5014938477",
+        "Home Depot": "https://www.homedepot.com/s/HCM16QWWW",
+        "Best Buy": "https://www.bestbuy.com/site/searchpage.jsp?st=HCM16QWWW",
+        "GE 官网": "https://products.geappliances.com/appliance/hotpoint-specs/HCM16QWWW"
+      },
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "model": "HCM18QWWW",
+      "brand": "Hotpoint",
+      "series": "Hotpoint Convertible Chest Freezer",
+      "capacityCuFt": 17.9,
+      "capacityTier": "大型 (15–18 ft³)",
+      "msrp": 799.0,
+      "channels": [
+        "Lowe's"
+      ],
+      "channelItem": "#5691936",
+      "image": "assets/products/HCM18QWWW.jpg",
+      "sellingPoints": "冷藏/冷冻切换、3篮、LED、门锁、红高温灯、非ES、非车库标",
+      "specs": {
+        "dimensions": "65 × 28.5 × 33.3 in",
+        "energyStar": "否",
+        "annualKwh": "",
+        "interiorLight": "LED",
+        "baskets": "3",
+        "basketMaterial": "",
+        "divider": "",
+        "tempAlarm": "高温指示灯；规格表 Temperature Alarm=No",
+        "powerIndicator": "是",
+        "doorLock": "是",
+        "tempControl": "机械式",
+        "liner": "白色内胆",
+        "defrost": "手动",
+        "convertible": "是",
+        "balancedLid": "有",
+        "casters": "",
+        "warranty": "1年有限保修",
+        "powerOutageHold": "24",
+        "garageReady": "室内/标准环境（详见规格页）"
+      },
+      "voc": {
+        "date": "2026-11-12",
+        "totalReviews": 105,
+        "lowStarCount": 9,
+        "rating": 4.55,
+        "sampleChannels": "Lowe's 原生",
+        "starDistribution": [
+          8,
+          0,
+          1,
+          13,
+          83
+        ],
+        "buyingDrivers": "17.9 cu.ft. 独有容量段 + 预算友好 + 冷藏/冷冻切换（6 明确） + 矮个家人亦能轻松够底 + 门店现货快速提货。",
+        "painPoints": "冷藏模式温度波动、门封结冰及到货破损。",
+        "actionFocus": "验证冷藏温差与门封贴合，分渠道复盘物流。",
+        "featureMentions": [
+          {
+            "feature": "渠道",
+            "mentions": 24,
+            "lowStar": 3
+          },
+          {
+            "feature": "冷藏/冷冻切换",
+            "mentions": 6,
+            "lowStar": 1
+          },
+          {
+            "feature": "食品框数量",
+            "mentions": 2,
+            "lowStar": 0
+          },
+          {
+            "feature": "温度控制",
+            "mentions": 2,
+            "lowStar": 1
+          },
+          {
+            "feature": "内灯",
+            "mentions": 1,
+            "lowStar": 0
+          },
+          {
+            "feature": "除霜方式",
+            "mentions": 1,
+            "lowStar": 0
+          },
+          {
+            "feature": "门锁",
+            "mentions": 1,
+            "lowStar": 0
+          }
+        ]
+      },
+      "orderTotals": {
+        "2025": 6293,
+        "2026": 2204
+      },
+      "links": {
+        "Lowe’s": "https://www.lowes.com/pd/Hotpoint-17-9-Cu-Feet-Manual-Defrost-Chest-Freezer-Convertible-to-Refrigerator-White/5014938535",
+        "Home Depot": "https://www.homedepot.com/s/HCM18QWWW",
+        "Best Buy": "https://www.bestbuy.com/site/searchpage.jsp?st=HCM18QWWW",
+        "GE 官网": "https://products.geappliances.com/appliance/hotpoint-specs/HCM18QWWW"
+      },
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "model": "HCM22QWWW",
+      "brand": "Hotpoint",
+      "series": "Hotpoint Convertible Chest Freezer",
+      "capacityCuFt": 21.7,
+      "capacityTier": "超大型 (20+ ft³)",
+      "msrp": 899.0,
+      "channels": [
+        "Lowe's"
+      ],
+      "channelItem": "#5691933",
+      "image": "assets/products/HCM22QWWW.jpg",
+      "sellingPoints": "冷藏/冷冻切换、4篮、LED、门锁、红高温灯、ENERGY STAR",
+      "specs": {
+        "dimensions": "73.2 × 32.9 × 33.3 in",
+        "energyStar": "是",
+        "annualKwh": "346",
+        "interiorLight": "LED",
+        "baskets": "4",
+        "basketMaterial": "",
+        "divider": "",
+        "tempAlarm": "高温指示灯；规格表 Temperature Alarm=No",
+        "powerIndicator": "是",
+        "doorLock": "是",
+        "tempControl": "机械式",
+        "liner": "白色内胆",
+        "defrost": "手动",
+        "convertible": "是",
+        "balancedLid": "有",
+        "casters": "",
+        "warranty": "1年有限保修",
+        "powerOutageHold": "24",
+        "garageReady": "室内/标准环境（详见规格页）"
+      },
+      "voc": {
+        "date": "2026-11-12",
+        "totalReviews": 129,
+        "lowStarCount": 8,
+        "rating": 4.73,
+        "sampleChannels": "Lowe's 原生",
+        "starDistribution": [
+          4,
+          1,
+          3,
+          10,
+          111
+        ],
+        "buyingDrivers": "预算内 21.7 大容积 + 冷藏/冷冻两用（7 明确） + ENERGY STAR（346 kWh/年） + 4 挂篮 + LED + 门锁 + 极安静，广泛服务于整批牛肉、12 箱肉/业务储冰与离网场景。",
+        "painPoints": "配送后模式误设、早期结霜及保修等待。",
+        "actionFocus": "强化冷冻与冷藏标识，加入交付模式确认。",
+        "featureMentions": [
+          {
+            "feature": "渠道",
+            "mentions": 28,
+            "lowStar": 5
+          },
+          {
+            "feature": "冷藏/冷冻切换",
+            "mentions": 7,
+            "lowStar": 1
+          },
+          {
+            "feature": "保修",
+            "mentions": 3,
+            "lowStar": 2
+          },
+          {
+            "feature": "脚轮",
+            "mentions": 3,
+            "lowStar": 0
+          },
+          {
+            "feature": "食品框数量",
+            "mentions": 2,
+            "lowStar": 0
+          },
+          {
+            "feature": "温度控制",
+            "mentions": 2,
+            "lowStar": 1
+          },
+          {
+            "feature": "内灯",
+            "mentions": 1,
+            "lowStar": 0
+          },
+          {
+            "feature": "平衡盖",
+            "mentions": 1,
+            "lowStar": 0
+          },
+          {
+            "feature": "除霜方式",
+            "mentions": 1,
+            "lowStar": 0
+          },
+          {
+            "feature": "门锁",
+            "mentions": 1,
+            "lowStar": 0
+          }
+        ]
+      },
+      "orderTotals": {
+        "2025": 6346,
+        "2026": 6308
+      },
+      "links": {
+        "Lowe’s": "https://www.lowes.com/pd/Hotpoint-21-7-Cu-Feet-Manual-Defrost-Chest-Freezer-Convertible-to-Refrigerator-White-ENERGY-STAR-Certified/5014938489",
+        "Home Depot": "https://www.homedepot.com/s/HCM22QWWW",
+        "Best Buy": "https://www.bestbuy.com/site/searchpage.jsp?st=HCM22QWWW",
+        "GE 官网": "https://products.geappliances.com/appliance/hotpoint-specs/HCM22QWWW"
+      },
+      "lastChecked": "2026-12-21"
+    }
+  ],
+  "competitorSpecs": [
+    {
+      "alignedModel": "HCM9QWWW",
+      "brand": "Vissani",
+      "model": "MDCF9WH",
+      "capacityCuFt": 8.8,
+      "channels": "Home Depot",
+      "dimensions": "38.78 × 23.62 × 33.46 in",
+      "energyStar": "否",
+      "annualKwh": "220",
+      "interiorLight": "LED",
+      "baskets": "3",
+      "basketMaterial": "塑料",
+      "divider": "是",
+      "tempAlarm": "Hubspace高温通知",
+      "doorLock": "",
+      "tempControl": "电子式；Wi-Fi或Bluetooth控制",
+      "liner": "",
+      "defrost": "手动",
+      "convertible": "是",
+      "balancedLid": "",
+      "casters": "调平脚",
+      "warranty": "整机1年零件及人工；压缩机零件5年",
+      "powerOutageHold": "",
+      "highlights": "1.门型：单门上掀盖×1，平衡盖 · 2.温控方式：外置电子温控；Hubspace Wi-Fi／Bluetooth、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×3 · 5.灯：LED内灯 · 6.锁：门锁未明确 · 7.脚轮：仅标调平脚 · 8.内胆：未明确材质 · 9.能耗：认证未明确；220kWh/年 · 10.断电保温时长：无明确小时数",
+      "link": "https://www.homedepot.com/p/Vissani-8-8-cu-ft-Smart-Manual-Defrost-Convertible-Garage-Ready-Chest-Freezer-in-White-Powered-by-Hubspace-MDCF9WH/330136654"
+    },
+    {
+      "alignedModel": "FCM11SRWW",
+      "brand": "Midea",
+      "model": "MRC10M5CWW",
+      "capacityCuFt": 10.4,
+      "channels": "Lowe's",
+      "dimensions": "41.9 × 25.2 × 33.2 in",
+      "energyStar": "否",
+      "annualKwh": "240",
+      "interiorLight": "LED",
+      "baskets": "3",
+      "basketMaterial": "塑料",
+      "divider": "",
+      "tempAlarm": "无",
+      "doorLock": "是",
+      "tempControl": "机械式",
+      "liner": "",
+      "defrost": "手动",
+      "convertible": "是",
+      "balancedLid": "有",
+      "casters": "0",
+      "warranty": "整机1年有限保修（零件及人工）",
+      "powerOutageHold": "",
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置机械旋钮、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×3，独立隔断未披露 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：无原配脚轮（0） · 8.内胆：未明确材质 · 9.能耗：非ENERGY STAR；240kWh/年 · 10.断电保温时长：无明确小时数",
+      "link": "https://www.homedepot.com/p/Frigidaire-10-cu-ft-Freezer-with-Manual-Defrost-Chest-Freezer-Easy-Drain-in-Black-Garage-Ready-EFRF1013/333079538"
+    },
+    {
+      "alignedModel": "FCM9SRWW",
+      "brand": "Whirlpool",
+      "model": "WZCN339TW",
+      "capacityCuFt": 8.8,
+      "channels": "Lowe's / Home Depot / Best Buy",
+      "dimensions": "37.59 × 24.21 × 33.46 in",
+      "energyStar": "否",
+      "annualKwh": "217",
+      "interiorLight": "无",
+      "baskets": "2",
+      "basketMaterial": "塑料",
+      "divider": "是",
+      "tempAlarm": "无",
+      "doorLock": "否",
+      "tempControl": "电子",
+      "liner": "",
+      "defrost": "手动",
+      "convertible": "否",
+      "balancedLid": "有",
+      "casters": "2轮（2固定+2移动）",
+      "warranty": "整机1年有限保修（零件及人工）",
+      "powerOutageHold": "",
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子温控、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×2，有隔断 · 5.灯：无内灯 · 6.锁：无门锁 · 7.脚轮：4轮 · 8.内胆：未明确材质 · 9.能耗：非ENERGY STAR；217kWh/年 · 10.断电保温时长：无明确小时数",
+      "link": "https://www.lowes.com/pd/Whirlpool-Whirlpool-9-cu-ft-Chest-Freezer-with-2-Storage-Baskets/5019825281<br>https://www.homedepot.com/p/Whirlpool-9-cu-ft-Manual-Defrost-Chest-Freezer-with-2-Storage-Baskets-in-White-Garage-Ready-WZCN339TW/342913085<br>https://www.bestbuy.com/product/whirlpool-9-cu-ft-chest-freezer-with-2-storage-baskets-white/J3KHVG4VP5/sku/6674351"
+    },
+    {
+      "alignedModel": "FCM11SRWW",
+      "brand": "Whirlpool",
+      "model": "WZCN3511TW",
+      "capacityCuFt": 11.0,
+      "channels": "Lowe's",
+      "dimensions": "44.09 × 27.75 × 33.46 in",
+      "energyStar": "否",
+      "annualKwh": "245",
+      "interiorLight": "",
+      "baskets": "2",
+      "basketMaterial": "塑料",
+      "divider": "是",
+      "tempAlarm": "",
+      "doorLock": "",
+      "tempControl": "电子",
+      "liner": "铝",
+      "defrost": "手动",
+      "convertible": "否",
+      "balancedLid": "有",
+      "casters": "有",
+      "warranty": "1-year limited",
+      "powerOutageHold": "",
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：前置电子温控，带电源指示灯，支持速冻 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×2，有隔断 · 5.灯：无内灯 · 6.锁：无门锁 · 7.脚轮：4轮 · 8.内胆：铝内胆 · 9.能耗：非ENERGY STAR，年耗电量 246 kWh · 10.断电保温时长：无明确小时数",
+      "link": "https://www.lowes.com/pd/Whirlpool-Whirlpool-11-cu-ft-Chest-Freezer-with-2-Storage-Baskets/5019825269<br>https://www.homedepot.com/p/Whirlpool-11-cu-ft-Manual-Defrost-Chest-Freezer-with-2-Storage-Baskets-in-White-Garage-Ready-WZCN3511TW/342913130<br>https://www.bestbuy.com/product/whirlpool-11-cu-ft-chest-freezer-with-2-storage-baskets-white/J3KHVG4576/sku/6674354"
+    },
+    {
+      "alignedModel": "FCM11SRWW",
+      "brand": "Frigidaire",
+      "model": "EFRF1005",
+      "capacityCuFt": 10.0,
+      "channels": "Home Depot / Walmart",
+      "dimensions": "44×25.4×33.3",
+      "energyStar": "",
+      "annualKwh": "233",
+      "interiorLight": "",
+      "baskets": "1",
+      "basketMaterial": "Vinyl涂层金属丝",
+      "divider": "未披露独立隔断",
+      "tempAlarm": "无",
+      "doorLock": "无",
+      "tempControl": "机械式外置旋钮",
+      "liner": "铝内胆",
+      "defrost": "手动",
+      "convertible": "无",
+      "balancedLid": "无",
+      "casters": "有调平脚",
+      "warranty": "1年有限保修",
+      "powerOutageHold": "",
+      "highlights": "1.门型：单门上掀盖×1 · 2.温控方式：外置机械旋钮，带电源指示灯 · 3.把手：一体式把手×1 · 4.食品筐：乙烯基涂层金属丝筐×1 · 5.灯：无内灯 · 6.锁：无门锁 · 7.脚轮：有调平脚 · 8.内胆：铝内胆 · 9.能耗：233 kWh/年，非 ENERGY STAR · 10.断电保温时长：未披露型号对应时长",
+      "link": "https://www.homedepot.com/p/Frigidaire-43-94-in-10-cu-ft-Manual-Defrost-Chest-Freezer-in-White-Garage-Ready-EFRF1005/328683794<br>https://www.walmart.com/ip/Frigidaire-10-Cu-ft-Chest-Freezer-White-Garage-Ready-Deep-Freezer-for-Basement-Kitchen-Bulk-Food-Storage/2437299078"
+    },
+    {
+      "alignedModel": "FCM11SRWW",
+      "brand": "Frigidaire",
+      "model": "EFRF1013",
+      "capacityCuFt": 10.0,
+      "channels": "Home Depot / Sam's Club",
+      "dimensions": "44 × 25.4 × 33.3 in",
+      "energyStar": "否",
+      "annualKwh": "233",
+      "interiorLight": "LED",
+      "baskets": "1",
+      "basketMaterial": "钢丝",
+      "divider": "",
+      "tempAlarm": "",
+      "doorLock": "是",
+      "tempControl": "机械式（7档）",
+      "liner": "铝内胆",
+      "defrost": "手动",
+      "convertible": "是",
+      "balancedLid": "",
+      "casters": "调平脚",
+      "warranty": "",
+      "powerOutageHold": "",
+      "highlights": "1.门型：单门上掀盖×1 · 2.温控方式：外置机械旋钮（7档）、冷藏切换未确认、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：食品筐×1 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：调平脚 · 8.内胆：铝内胆 · 9.能耗：非ENERGY STAR；233kWh/年 · 10.断电保温时长：无明确小时数",
+      "link": "https://www.homedepot.com/p/Frigidaire-10-cu-ft-Freezer-with-Manual-Defrost-Chest-Freezer-Easy-Drain-in-Black-Garage-Ready-EFRF1013/333079538<br>https://www.samsclub.com/ip/frigidaire-chest-freezer-10-0-cu-ft-granite-finish/17396164948<br>https://www.lowes.com/pd/Frigidaire-10-0-CU-FT-GRANITE-DESIGN-CHEST-FREEZER/5016697927"
+    },
+    {
+      "alignedModel": "FCM11SRWW",
+      "brand": "Frigidaire",
+      "model": "FFCS1062AW",
+      "capacityCuFt": 10.0,
+      "channels": "Lowe's / Home Depot / Best Buy",
+      "dimensions": "41.875×23.3125×33.375",
+      "energyStar": "",
+      "annualKwh": "240",
+      "interiorLight": "LED",
+      "baskets": "3",
+      "basketMaterial": "塑料",
+      "divider": "是",
+      "tempAlarm": "无",
+      "doorLock": "是",
+      "tempControl": "电子",
+      "liner": "",
+      "defrost": "是",
+      "convertible": "手动",
+      "balancedLid": "有",
+      "casters": "有",
+      "warranty": "1-year limited",
+      "powerOutageHold": "36",
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子数显，冷藏／冷冻切换，带电源指示灯、速冻和高温报警，有温控锁 · 3.把手：一体式把手×1 · 4.食品筐：塑料滑动筐×2 · 5.灯：LED 内灯 · 6.锁：无门锁 · 7.脚轮：有调平脚 · 8.内胆：材质未披露 · 9.能耗：240 kWh/年，非 ENERGY STAR · 10.断电保温时长：闭盖至少36小时",
+      "link": "https://www.lowes.com/pd/Frigidaire-10-4-cu-ft-Garage-Ready-Chest-Freezer-Convertible-to-Refrigerator-White/5018565203<br>https://www.homedepot.com/p/Frigidaire-10-cu-ft-Convertible-Garage-Ready-Manual-Defrost-Chest-Freezer-in-White-FFCS1062AW/339414042<br>https://www.bestbuy.com/product/frigidaire-10-cu-ft-garage-ready-chest-freezer-white/J3GWPSKSZC"
+    },
+    {
+      "alignedModel": "FCM11SRWW",
+      "brand": "INSIGNIA",
+      "model": "NS-CZ104WH27",
+      "capacityCuFt": 10.4,
+      "channels": "Best Buy",
+      "dimensions": "41.9375×23.3125×33.25",
+      "energyStar": "否",
+      "annualKwh": "240",
+      "interiorLight": "LED",
+      "baskets": "2",
+      "basketMaterial": "金属丝",
+      "divider": "无",
+      "tempAlarm": "无",
+      "doorLock": "无",
+      "tempControl": "机械式",
+      "liner": "",
+      "defrost": "手动",
+      "convertible": "否",
+      "balancedLid": "有",
+      "casters": "调平脚",
+      "warranty": "1年有限保修",
+      "powerOutageHold": "",
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置机械旋钮，带电源指示灯 · 3.把手：嵌入式把手×1 · 4.食品筐：金属丝筐×2 · 5.灯：LED 内灯 · 6.锁：无门锁 · 7.脚轮：有调平脚 · 8.内胆：材质未披露 · 9.能耗：240 kWh/年，非 ENERGY STAR · 10.断电保温时长：未披露型号对应时长",
+      "link": "https://www.bestbuy.com/product/insignia-10-4-cu-ft-manual-defrost-garage-ready-chest-freezer-white/J2FPJK96JW/sku/6675762"
+    },
+    {
+      "alignedModel": "FCM11SRWW",
+      "brand": "INSIGNIA",
+      "model": "NS-CZ10WH26L",
+      "capacityCuFt": 10.4,
+      "channels": "Best Buy",
+      "dimensions": "41.9×23.3×33.2",
+      "energyStar": "否",
+      "annualKwh": "240",
+      "interiorLight": "LED",
+      "baskets": "1",
+      "basketMaterial": "塑料",
+      "divider": "无",
+      "tempAlarm": "无",
+      "doorLock": "无",
+      "tempControl": "机械式",
+      "liner": "",
+      "defrost": "手动",
+      "convertible": "是",
+      "balancedLid": "有",
+      "casters": "调平脚",
+      "warranty": "1年有限保修",
+      "powerOutageHold": "",
+      "highlights": "1.门型：单门上掀盖×1 · 2.温控方式：外置机械旋钮，冷藏／冷冻切换，带电源指示灯 · 3.把手：嵌入式把手×1 · 4.食品筐：可提取塑料筐×1 · 5.灯：LED 内灯 · 6.锁：无门锁 · 7.脚轮：调平脚×2 · 8.内胆：材质未披露 · 9.能耗：240 kWh/年，非 ENERGY STAR · 10.断电保温时长：未披露型号对应时长",
+      "link": "https://www.bestbuy.com/product/insignia-10-4-cu-ft-garage-ready-chest-freezer-white/J2FPJK9PJZ"
+    },
+    {
+      "alignedModel": "FCM16SLWW",
+      "brand": "Frigidaire",
+      "model": "FFCL1562AW",
+      "capacityCuFt": 14.8,
+      "channels": "Home Depot / Best Buy",
+      "dimensions": "49.4375 × 28.9375 × 33.25 in",
+      "energyStar": "否",
+      "annualKwh": "296",
+      "interiorLight": "LED",
+      "baskets": "2",
+      "basketMaterial": "塑料",
+      "divider": "",
+      "tempAlarm": "有",
+      "doorLock": "是",
+      "tempControl": "外置电子温控＋数字显示；速冻",
+      "liner": "未明确材质（易清洁内胆）",
+      "defrost": "手动",
+      "convertible": "是",
+      "balancedLid": "有",
+      "casters": "4轮",
+      "warranty": "整机1年有限保修（零件及人工）",
+      "powerOutageHold": "120",
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子温控＋数字显示；速冻、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×2 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：脚轮×4 · 8.内胆：未明确材质（易清洁内胆） · 9.能耗：非ENERGY STAR；296kWh/年 · 10.断电保温时长：120h（阵容资料5天）",
+      "link": "https://www.homedepot.com/p/Frigidaire-15-cu-ft-Convertible-Garage-Ready-Manual-Defrost-Chest-Freezer-in-White-with-Freeze-Boost-FFCL1562AW/340917630<br>https://www.bestbuy.com/product/frigidaire-15-cu-ft-convertible-garage-ready-chest-freezer-white/J3GWPSKSH2"
+    },
+    {
+      "alignedModel": "FCM16SLWW",
+      "brand": "INSIGNIA",
+      "model": "NS-CZ131WH27",
+      "capacityCuFt": 13.1,
+      "channels": "Best Buy",
+      "dimensions": "51.19 × 29.94 × 33.5 in",
+      "energyStar": "否",
+      "annualKwh": "274",
+      "interiorLight": "LED",
+      "baskets": "2",
+      "basketMaterial": "钢丝",
+      "divider": "",
+      "tempAlarm": "",
+      "doorLock": "是",
+      "tempControl": "外置机械旋钮",
+      "liner": "",
+      "defrost": "手动",
+      "convertible": "否",
+      "balancedLid": "有",
+      "casters": "4轮",
+      "warranty": "1年零件及人工（零售规格）",
+      "powerOutageHold": "",
+      "highlights": "1.门型：单门上掀盖×1，平衡盖 · 2.温控方式：外置机械旋钮、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：金属丝食品筐×2 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：脚轮×4 · 8.内胆：未明确材质 · 9.能耗：非ENERGY STAR；274kWh/年 · 10.断电保温时长：无明确小时数",
+      "link": "https://www.bestbuy.com/product/insignia-13-1-cu-ft-manual-defrost-garage-ready-chest-freezer-white/J2FPJK96C7/sku/6675768"
+    },
+    {
+      "alignedModel": "FCM16SLWW",
+      "brand": "INSIGNIA",
+      "model": "NS-CZ14WH2",
+      "capacityCuFt": 14.0,
+      "channels": "",
+      "dimensions": "54.625×28.25×32.3125",
+      "energyStar": "否",
+      "annualKwh": "282",
+      "interiorLight": "LED",
+      "baskets": "3",
+      "basketMaterial": "金属丝",
+      "divider": "无",
+      "tempAlarm": "无",
+      "doorLock": "实体锁",
+      "tempControl": "机械式",
+      "liner": "",
+      "defrost": "手动",
+      "convertible": "否",
+      "balancedLid": "",
+      "casters": "调平脚",
+      "warranty": "1年有限保修",
+      "powerOutageHold": "",
+      "highlights": "1.门型：单门上掀盖×1 · 2.温控方式：外置机械旋钮，带电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：金属丝筐×3 · 5.灯：LED 内灯 · 6.锁：有实体门锁，配钥匙 · 7.脚轮：有调平脚 · 8.内胆：铝内胆 · 9.能耗：282 kWh/年，非 ENERGY STAR · 10.断电保温时长：未披露型号对应时长",
+      "link": "https://www.bestbuy.com/product/insignia-14-0-cu-ft-garage-ready-chest-freezer-white/J2FPJKY9X5"
+    },
+    {
+      "alignedModel": "FCM16SLWW",
+      "brand": "INSIGNIA",
+      "model": "NS-CZ156WH27",
+      "capacityCuFt": 15.6,
+      "channels": "Best Buy",
+      "dimensions": "55.56 × 31.31 × 34.44 in",
+      "energyStar": "否",
+      "annualKwh": "306",
+      "interiorLight": "LED",
+      "baskets": "3",
+      "basketMaterial": "钢丝",
+      "divider": "",
+      "tempAlarm": "有",
+      "doorLock": "是",
+      "tempControl": "外置电子按键；速冻／面板锁",
+      "liner": "",
+      "defrost": "手动",
+      "convertible": "否",
+      "balancedLid": "有",
+      "casters": "4轮",
+      "warranty": "1年零件及人工（零售规格）",
+      "powerOutageHold": "",
+      "highlights": "1.门型：单门上掀盖×1，平衡盖 · 2.温控方式：外置电子按键；速冻／面板锁、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：金属丝食品筐×3 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：脚轮×4 · 8.内胆：未明确材质 · 9.能耗：非ENERGY STAR；306kWh/年 · 10.断电保温时长：无明确小时数",
+      "link": "https://www.bestbuy.com/product/insignia-15-6-cu-ft-manual-defrost-garage-ready-chest-freezer-white/J2FPJK96CG/sku/6675764"
+    },
+    {
+      "alignedModel": "FCM16SLWW",
+      "brand": "Whirlpool",
+      "model": "WZCC5516TW",
+      "capacityCuFt": 16.0,
+      "channels": "Lowe's / Home Depot / Best Buy",
+      "dimensions": "55.55 × 29.33 × 33.44 in",
+      "energyStar": "否",
+      "annualKwh": "307",
+      "interiorLight": "LED",
+      "baskets": "3",
+      "basketMaterial": "塑料",
+      "divider": "有（Storage Divider，可作接水盘）",
+      "tempAlarm": "有",
+      "doorLock": "是",
+      "tempControl": "外置电子温控",
+      "liner": "铝",
+      "defrost": "手动",
+      "convertible": "是",
+      "balancedLid": "有",
+      "casters": "4（2定向＋2万向）",
+      "warranty": "1-year limited",
+      "powerOutageHold": "",
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子温控、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×3，有隔断 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：脚轮×4（2定向＋2万向） · 8.内胆：未明确材质 · 9.能耗：非ENERGY STAR；307kWh/年 · 10.断电保温时长：无明确小时数",
+      "link": "https://www.lowes.com/pd/Whirlpool-Whirlpool-16-Cu-Ft-Convertible-Freezer-to-Fridge-Chest-Freezer-with-3-Storage-Baskets/5019718811<br>https://www.homedepot.com/p/Whirlpool-16-cu-ft-Manual-Defrost-Convertible-Freezer-to-Fridge-Chest-Freezer-with-3-Storage-Baskets-in-White-Garage-Ready-WZCC5516TW/342913000<br>https://www.bestbuy.com/product/whirlpool-16-cu-ft-convertible-freezer-to-fridge-chest-freezer-with-3-storage-baskets-white/J3KHVG4VL2/sku/6674353"
+    },
+    {
+      "alignedModel": "FCM16DLWW",
+      "brand": "Whirlpool",
+      "model": "WZCC7516TW",
+      "capacityCuFt": 16.0,
+      "channels": "Lowe's",
+      "dimensions": "55.55 × 29.33 × 33.44 in",
+      "energyStar": "否",
+      "annualKwh": "",
+      "interiorLight": "LED",
+      "baskets": "3",
+      "basketMaterial": "塑料",
+      "divider": "有（Storage Divider，可作接水盘）",
+      "tempAlarm": "无",
+      "doorLock": "是",
+      "tempControl": "外置电子温控",
+      "liner": "",
+      "defrost": "手动",
+      "convertible": "是",
+      "balancedLid": "有",
+      "casters": "4（2定向＋2万向）",
+      "warranty": "",
+      "powerOutageHold": "",
+      "highlights": "1.门型：双门上掀盖×2，带平衡盖 · 2.温控方式：外置电子温控、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×2 · 4.食品筐：塑料食品筐×3，有隔断 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：脚轮×4（2定向＋2万向） · 8.内胆：未明确材质 · 9.能耗：非ENERGY STAR · 10.断电保温时长：无明确小时数",
+      "link": "https://www.lowes.com/pd/Whirlpool-16-cu-ft-Garage-Ready-Frost-free-Chest-Freezer-Convertible-to-Refrigerator-White/5018283529"
+    },
+    {
+      "alignedModel": "FCM16SLWW",
+      "brand": "Amana",
+      "model": "AZC5216LW",
+      "capacityCuFt": 16.0,
+      "channels": "Lowe's / Best Buy / Menards",
+      "dimensions": "55.25 × 28.68 × 36 in",
+      "energyStar": "否",
+      "annualKwh": "313",
+      "interiorLight": "无",
+      "baskets": "1",
+      "basketMaterial": "金属丝",
+      "divider": "1个抬高储物区带分隔",
+      "tempAlarm": "有",
+      "doorLock": "否",
+      "tempControl": "非电子/旋钮",
+      "liner": "",
+      "defrost": "手动",
+      "convertible": "是",
+      "balancedLid": "",
+      "casters": "2（2个滚轮＋2个固定脚）",
+      "warranty": "",
+      "powerOutageHold": "",
+      "highlights": "1.门型：单门上掀盖×1 · 2.温控方式：外置旋钮；冷藏/冷冻切换、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：提拉式把手×1 · 4.食品筐：金属丝食品筐×1，有隔断 · 5.灯：无内灯 · 6.锁：无门锁 · 7.脚轮：滚轮×2，另有固定脚×2 · 8.内胆：未明确材质 · 9.能耗：非ENERGY STAR；313kWh/年 · 10.断电保温时长：无明确小时数",
+      "link": "https://www.lowes.com/pd/Amana-Garage-Ready-16-cu-ft-Garage-Ready-Manual-Defrost-Chest-Freezer-with-Temperature-Alarm-White/5013468475<br>https://www.bestbuy.com/product/amana-16-cu-ft-chest-freezer-with-basket-white/JCQ6HW9C2C<br>https://www.menards.com/main/appliances/freezers-ice-makers/amana-reg-16-cu-ft-chest-freezer/azc5216lw/p-13285244102374333-c-7214.htm"
+    },
+    {
+      "alignedModel": "FCM22DLWW",
+      "brand": "Frigidaire",
+      "model": "FFCL2062AW",
+      "capacityCuFt": 19.8,
+      "channels": "Home Depot / Best Buy",
+      "dimensions": "65.5625 × 27 × 33.25 in",
+      "energyStar": "否",
+      "annualKwh": "361",
+      "interiorLight": "LED",
+      "baskets": "2",
+      "basketMaterial": "塑料",
+      "divider": "",
+      "tempAlarm": "有",
+      "doorLock": "是",
+      "tempControl": "外置电子温控＋数字显示；速冻",
+      "liner": "",
+      "defrost": "手动",
+      "convertible": "是",
+      "balancedLid": "有",
+      "casters": "4",
+      "warranty": "整机1年有限保修（零件及人工）",
+      "powerOutageHold": "120",
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子温控＋数字显示；速冻、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×2 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：脚轮×4 · 8.内胆：未明确材质（易清洁内胆） · 9.能耗：非ENERGY STAR；361kWh/年 · 10.断电保温时长：120h（阵容资料5天）",
+      "link": "https://www.homedepot.com/p/Frigidaire-20-cu-ft-Convertible-Garage-Ready-Manual-Defrost-Chest-Freezer-in-White-with-Freeze-Boost-FFCL2062AW/340917631<br>https://www.bestbuy.com/product/frigidaire-20-cu-ft-convertible-garage-ready-chest-freezer-white/J3GWPSKSHP/sku/6672082"
+    },
+    {
+      "alignedModel": "HCM18QWWW",
+      "brand": "Whirlpool",
+      "model": "WZCC5519TW",
+      "capacityCuFt": 19.0,
+      "channels": "Lowe's / Home Depot / Best Buy",
+      "dimensions": "65.5906 × 29.3307 × 34.4488 in",
+      "energyStar": "否",
+      "annualKwh": "",
+      "interiorLight": "LED",
+      "baskets": "4",
+      "basketMaterial": "塑料",
+      "divider": "有（Storage Divider，可作接水盘）",
+      "tempAlarm": "有",
+      "doorLock": "是",
+      "tempControl": "电子",
+      "liner": "",
+      "defrost": "手动",
+      "convertible": "是",
+      "balancedLid": "有",
+      "casters": "",
+      "warranty": "整机1年有限保修（零件及人工）",
+      "powerOutageHold": "",
+      "highlights": "1.门型：双门上掀盖×2，带平衡盖 · 2.温控方式：外置电子温控、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×2 · 4.食品筐：塑料食品筐×4，有隔断 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：有轮 · 8.内胆：未明确材质 · 9.能耗：非ENERGY STAR · 10.断电保温时长：无明确小时数",
+      "link": "https://www.lowes.com/pd/Whirlpool-Whirlpool-19-cu-ft-Convertible-Freezer-to-Fridge-Chest-Freezer-with-4-Storage-Baskets/5021389977<br>https://www.homedepot.com/p/Whirlpool-19-cu-ft-Manual-Defrost-Convertible-Freezer-to-Fridge-Chest-Freezer-with-4-Storage-Baskets-in-White-Garage-Ready-WZCC5519TW/342913144<br>https://www.bestbuy.com/product/whirlpool-19-cu-ft-convertible-freezer-to-fridge-chest-freezer-with-4-storage-baskets-white/J3KHVG4VYY"
+    },
+    {
+      "alignedModel": "FCM22DLWW",
+      "brand": "Whirlpool",
+      "model": "WZCC5522TW",
+      "capacityCuFt": 22.0,
+      "channels": "Lowe's / Home Depot / Best Buy",
+      "dimensions": "74.96 × 29.33 × 34.44 in",
+      "energyStar": "否",
+      "annualKwh": "",
+      "interiorLight": "LED",
+      "baskets": "4",
+      "basketMaterial": "塑料",
+      "divider": "有（Storage Divider，可作接水盘）",
+      "tempAlarm": "有",
+      "doorLock": "是",
+      "tempControl": "电子",
+      "liner": "",
+      "defrost": "手动",
+      "convertible": "是",
+      "balancedLid": "有",
+      "casters": "",
+      "warranty": "整机1年有限保修（零件及人工）",
+      "powerOutageHold": "",
+      "highlights": "1.门型：双门上掀盖×2，带平衡盖 · 2.温控方式：外置电子温控、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×2 · 4.食品筐：塑料食品筐×4，有隔断 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：有轮 · 8.内胆：未明确材质 · 9.能耗：非ENERGY STAR · 10.断电保温时长：无明确小时数",
+      "link": "https://www.lowes.com/pd/Whirlpool-Whirlpool-22-cu-ft-Convertible-Freezer-to-Fridge-Chest-Freezer-with-4-Storage-Baskets/5021389927<br>https://www.homedepot.com/p/Whirlpool-22-cu-ft-Manual-Defrost-Convertible-Freezer-to-Fridge-Chest-Freezer-with-4-Storage-Baskets-in-White-Garage-Ready-WZCC5522TW/342913187<br>https://www.bestbuy.com/product/whirlpool-22-cu-ft-convertible-freezer-to-fridge-chest-freezer-with-4-storage-baskets-white/J3KHVG4VYH"
+    },
+    {
+      "alignedModel": "FCM22DLWW",
+      "brand": "Frigidaire",
+      "model": "FFCL2562AW",
+      "capacityCuFt": 24.9,
+      "channels": "Home Depot / Best Buy",
+      "dimensions": "80.1875 × 27 × 33.25 in",
+      "energyStar": "否",
+      "annualKwh": "425",
+      "interiorLight": "LED",
+      "baskets": "2",
+      "basketMaterial": "塑料",
+      "divider": "",
+      "tempAlarm": "有",
+      "doorLock": "是",
+      "tempControl": "电子",
+      "liner": "",
+      "defrost": "手动",
+      "convertible": "是",
+      "balancedLid": "有",
+      "casters": "6轮",
+      "warranty": "整机1年有限保修（零件及人工）",
+      "powerOutageHold": "120",
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子温控＋数字显示；速冻、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×2，独立隔断未披露 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：脚轮×6 · 8.内胆：未明确材质（易清洁内胆） · 9.能耗：非ENERGY STAR；425kWh/年 · 10.断电保温时长：120h（阵容资料5天）",
+      "link": "https://www.homedepot.com/p/Frigidaire-25-cu-ft-Convertible-Garage-Ready-Manual-Defrost-Chest-Freezer-in-White-with-Freeze-Boost-FFCL2562AW/340917634<br>https://www.bestbuy.com/product/frigidaire-25-cu-ft-convertible-garage-ready-chest-freezer-white/J3GWPSKSHT/sku/6672078"
+    }
+  ],
+  "competitorBenchmarks": [
+    {
+      "ownModel": "HCM9QWWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Whirlpool",
+      "competitorModel": "WZCN339TW",
+      "channel": "Lowe’s",
+      "capacityCuFt": 8.8,
+      "competitorOriginal": 388.0,
+      "competitorPrice": 388.0,
+      "ownPrice": 299.0,
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子温控、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×2，有隔断 · 5.灯：无内灯 · 6.锁：无门锁 · 7.脚轮：4轮 · 8.内胆：未明确材质 · 9.能耗：非ENERGY STAR；217kWh/年 · 10.断电保温时长：无明确小时数",
+      "conclusion": "同日同渠道，我方低 $89.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.lowes.com/pd/Whirlpool-Whirlpool-9-cu-ft-Chest-Freezer-with-2-Storage-Baskets/5019825281"
+    },
+    {
+      "ownModel": "FCM9SRWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Whirlpool",
+      "competitorModel": "WZCN339TW",
+      "channel": "Home Depot",
+      "capacityCuFt": 8.8,
+      "competitorOriginal": 388.0,
+      "competitorPrice": 349.0,
+      "ownPrice": 611.0,
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子温控、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×2，有隔断 · 5.灯：无内灯 · 6.锁：无门锁 · 7.脚轮：4轮 · 8.内胆：未明确材质 · 9.能耗：非ENERGY STAR；217kWh/年 · 10.断电保温时长：无明确小时数",
+      "conclusion": "同日同渠道，我方高 $262.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.homedepot.com/p/Whirlpool-9-cu-ft-Manual-Defrost-Chest-Freezer-with-2-Storage-Baskets-in-White-Garage-Ready-WZCN339TW/342913085"
+    },
+    {
+      "ownModel": "FCM9SRWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Whirlpool",
+      "competitorModel": "WZCN339TW",
+      "channel": "Best Buy",
+      "capacityCuFt": 8.8,
+      "competitorOriginal": null,
+      "competitorPrice": 349.99,
+      "ownPrice": 629.99,
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子温控、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×2，有隔断 · 5.灯：无内灯 · 6.锁：无门锁 · 7.脚轮：4轮 · 8.内胆：未明确材质 · 9.能耗：非ENERGY STAR；217kWh/年 · 10.断电保温时长：无明确小时数",
+      "conclusion": "同日同渠道，我方高 $280.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.bestbuy.com/product/whirlpool-9-cu-ft-chest-freezer-with-2-storage-baskets-white/J3KHVG4VP5/sku/6674351"
+    },
+    {
+      "ownModel": "FCM11SRWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Whirlpool",
+      "competitorModel": "WZCN3511TW",
+      "channel": "Lowe’s",
+      "capacityCuFt": 11.0,
+      "competitorOriginal": 443.0,
+      "competitorPrice": 443.0,
+      "ownPrice": 809.0,
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：前置电子温控，带电源指示灯，支持速冻 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×2，有隔断 · 5.灯：无内灯 · 6.锁：无门锁 · 7.脚轮：4轮 · 8.内胆：铝内胆 · 9.能耗：非ENERGY STAR，年耗电量 246 kWh · 10.断电保温时长：无明确小时数",
+      "conclusion": "同日同渠道，我方高 $366.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.lowes.com/pd/Whirlpool-Whirlpool-11-cu-ft-Chest-Freezer-with-2-Storage-Baskets/5019825269"
+    },
+    {
+      "ownModel": "FCM11SRWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Whirlpool",
+      "competitorModel": "WZCN3511TW",
+      "channel": "Home Depot",
+      "capacityCuFt": 11.0,
+      "competitorOriginal": 443.0,
+      "competitorPrice": 399.0,
+      "ownPrice": 791.0,
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：前置电子温控，带电源指示灯，支持速冻 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×2，有隔断 · 5.灯：无内灯 · 6.锁：无门锁 · 7.脚轮：4轮 · 8.内胆：铝内胆 · 9.能耗：非ENERGY STAR，年耗电量 246 kWh · 10.断电保温时长：无明确小时数",
+      "conclusion": "同日同渠道，我方高 $392.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.homedepot.com/p/Whirlpool-11-cu-ft-Manual-Defrost-Chest-Freezer-with-2-Storage-Baskets-in-White-Garage-Ready-WZCN3511TW/342913130"
+    },
+    {
+      "ownModel": "FCM11SRWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Whirlpool",
+      "competitorModel": "WZCN3511TW",
+      "channel": "Best Buy",
+      "capacityCuFt": 11.0,
+      "competitorOriginal": null,
+      "competitorPrice": 399.99,
+      "ownPrice": 809.99,
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：前置电子温控，带电源指示灯，支持速冻 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×2，有隔断 · 5.灯：无内灯 · 6.锁：无门锁 · 7.脚轮：4轮 · 8.内胆：铝内胆 · 9.能耗：非ENERGY STAR，年耗电量 246 kWh · 10.断电保温时长：无明确小时数",
+      "conclusion": "同日同渠道，我方高 $410.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.bestbuy.com/product/whirlpool-11-cu-ft-chest-freezer-with-2-storage-baskets-white/J3KHVG4576/sku/6674354"
+    },
+    {
+      "ownModel": "FCM16DLWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Whirlpool",
+      "competitorModel": "WZCC7516TW",
+      "channel": "Lowe’s",
+      "capacityCuFt": 16.0,
+      "competitorOriginal": 999.0,
+      "competitorPrice": 599.0,
+      "ownPrice": 989.0,
+      "highlights": "1.门型：双门上掀盖×2，带平衡盖 · 2.温控方式：外置电子温控、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×2 · 4.食品筐：塑料食品筐×3，有隔断 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：脚轮×4（2定向＋2万向） · 8.内胆：未明确材质 · 9.能耗：非ENERGY STAR · 10.断电保温时长：无明确小时数",
+      "conclusion": "同日同渠道，我方高 $390.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.lowes.com/pd/Whirlpool-16-cu-ft-Garage-Ready-Frost-free-Chest-Freezer-Convertible-to-Refrigerator-White/5018283529"
+    },
+    {
+      "ownModel": "HCM16QWWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Whirlpool",
+      "competitorModel": "WZCC5516TW",
+      "channel": "Lowe’s",
+      "capacityCuFt": 16.0,
+      "competitorOriginal": 665.0,
+      "competitorPrice": 665.0,
+      "ownPrice": 629.0,
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子温控、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×3，有隔断 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：脚轮×4（2定向＋2万向） · 8.内胆：未明确材质 · 9.能耗：非ENERGY STAR；307kWh/年 · 10.断电保温时长：无明确小时数",
+      "conclusion": "同日同渠道，我方低 $36.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.lowes.com/pd/Whirlpool-Whirlpool-16-Cu-Ft-Convertible-Freezer-to-Fridge-Chest-Freezer-with-3-Storage-Baskets/5019718811"
+    },
+    {
+      "ownModel": "FCM16SLWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Whirlpool",
+      "competitorModel": "WZCC5516TW",
+      "channel": "Home Depot",
+      "capacityCuFt": 16.0,
+      "competitorOriginal": null,
+      "competitorPrice": 599.0,
+      "ownPrice": 881.0,
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子温控、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×3，有隔断 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：脚轮×4（2定向＋2万向） · 8.内胆：未明确材质 · 9.能耗：非ENERGY STAR；307kWh/年 · 10.断电保温时长：无明确小时数",
+      "conclusion": "同日同渠道，我方高 $282.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.homedepot.com/p/Whirlpool-16-cu-ft-Manual-Defrost-Convertible-Freezer-to-Fridge-Chest-Freezer-with-3-Storage-Baskets-in-White-Garage-Ready-WZCC5516TW/342913000"
+    },
+    {
+      "ownModel": "FCM16SLWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Whirlpool",
+      "competitorModel": "WZCC5516TW",
+      "channel": "Best Buy",
+      "capacityCuFt": 16.0,
+      "competitorOriginal": null,
+      "competitorPrice": 599.99,
+      "ownPrice": 899.99,
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子温控、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×3，有隔断 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：脚轮×4（2定向＋2万向） · 8.内胆：未明确材质 · 9.能耗：非ENERGY STAR；307kWh/年 · 10.断电保温时长：无明确小时数",
+      "conclusion": "同日同渠道，我方高 $300.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.bestbuy.com/product/whirlpool-16-cu-ft-convertible-freezer-to-fridge-chest-freezer-with-3-storage-baskets-white/J3KHVG4VL2/sku/6674353"
+    },
+    {
+      "ownModel": "HCM18QWWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Whirlpool",
+      "competitorModel": "WZCC5519TW",
+      "channel": "Lowe’s",
+      "capacityCuFt": 19.0,
+      "competitorOriginal": 721.0,
+      "competitorPrice": 721.0,
+      "ownPrice": 649.0,
+      "highlights": "1.门型：双门上掀盖×2，带平衡盖 · 2.温控方式：外置电子温控、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×2 · 4.食品筐：塑料食品筐×4，有隔断 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：有轮 · 8.内胆：未明确材质 · 9.能耗：非ENERGY STAR · 10.断电保温时长：无明确小时数",
+      "conclusion": "同日同渠道，我方低 $72.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.lowes.com/pd/Whirlpool-Whirlpool-19-cu-ft-Convertible-Freezer-to-Fridge-Chest-Freezer-with-4-Storage-Baskets/5021389977"
+    },
+    {
+      "ownModel": "HCM18QWWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Whirlpool",
+      "competitorModel": "WZCC5519TW",
+      "channel": "Home Depot",
+      "capacityCuFt": 19.0,
+      "competitorOriginal": null,
+      "competitorPrice": 649.0,
+      "ownPrice": null,
+      "highlights": "1.门型：双门上掀盖×2，带平衡盖 · 2.温控方式：外置电子温控、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×2 · 4.食品筐：塑料食品筐×4，有隔断 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：有轮 · 8.内胆：未明确材质 · 9.能耗：非ENERGY STAR · 10.断电保温时长：无明确小时数",
+      "conclusion": "暂无同日同渠道的我方价格。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.homedepot.com/p/Whirlpool-19-cu-ft-Manual-Defrost-Convertible-Freezer-to-Fridge-Chest-Freezer-with-4-Storage-Baskets-in-White-Garage-Ready-WZCC5519TW/342913144"
+    },
+    {
+      "ownModel": "HCM18QWWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Whirlpool",
+      "competitorModel": "WZCC5519TW",
+      "channel": "Best Buy",
+      "capacityCuFt": 19.0,
+      "competitorOriginal": null,
+      "competitorPrice": 649.99,
+      "ownPrice": null,
+      "highlights": "1.门型：双门上掀盖×2，带平衡盖 · 2.温控方式：外置电子温控、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×2 · 4.食品筐：塑料食品筐×4，有隔断 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：有轮 · 8.内胆：未明确材质 · 9.能耗：非ENERGY STAR · 10.断电保温时长：无明确小时数",
+      "conclusion": "暂无同日同渠道的我方价格。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.bestbuy.com/product/whirlpool-19-cu-ft-convertible-freezer-to-fridge-chest-freezer-with-4-storage-baskets-white/J3KHVG4VYY"
+    },
+    {
+      "ownModel": "HCM22QWWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Whirlpool",
+      "competitorModel": "WZCC5522TW",
+      "channel": "Lowe’s",
+      "capacityCuFt": 22.0,
+      "competitorOriginal": 887.0,
+      "competitorPrice": 887.0,
+      "ownPrice": 799.0,
+      "highlights": "1.门型：双门上掀盖×2，带平衡盖 · 2.温控方式：外置电子温控、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×2 · 4.食品筐：塑料食品筐×4，有隔断 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：有轮 · 8.内胆：未明确材质 · 9.能耗：非ENERGY STAR · 10.断电保温时长：无明确小时数",
+      "conclusion": "同日同渠道，我方低 $88.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.lowes.com/pd/Whirlpool-Whirlpool-22-cu-ft-Convertible-Freezer-to-Fridge-Chest-Freezer-with-4-Storage-Baskets/5021389927"
+    },
+    {
+      "ownModel": "FCM22DLWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Whirlpool",
+      "competitorModel": "WZCC5522TW",
+      "channel": "Home Depot",
+      "capacityCuFt": 22.0,
+      "competitorOriginal": null,
+      "competitorPrice": 799.0,
+      "ownPrice": 1151.0,
+      "highlights": "1.门型：双门上掀盖×2，带平衡盖 · 2.温控方式：外置电子温控、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×2 · 4.食品筐：塑料食品筐×4，有隔断 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：有轮 · 8.内胆：未明确材质 · 9.能耗：非ENERGY STAR · 10.断电保温时长：无明确小时数",
+      "conclusion": "同日同渠道，我方高 $352.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.homedepot.com/p/Whirlpool-22-cu-ft-Manual-Defrost-Convertible-Freezer-to-Fridge-Chest-Freezer-with-4-Storage-Baskets-in-White-Garage-Ready-WZCC5522TW/342913187"
+    },
+    {
+      "ownModel": "FCM22DLWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Whirlpool",
+      "competitorModel": "WZCC5522TW",
+      "channel": "Best Buy",
+      "capacityCuFt": 22.0,
+      "competitorOriginal": null,
+      "competitorPrice": 798.99,
+      "ownPrice": 1169.99,
+      "highlights": "1.门型：双门上掀盖×2，带平衡盖 · 2.温控方式：外置电子温控、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×2 · 4.食品筐：塑料食品筐×4，有隔断 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：有轮 · 8.内胆：未明确材质 · 9.能耗：非ENERGY STAR · 10.断电保温时长：无明确小时数",
+      "conclusion": "同日同渠道，我方高 $371.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.bestbuy.com/product/whirlpool-22-cu-ft-convertible-freezer-to-fridge-chest-freezer-with-4-storage-baskets-white/J3KHVG4VYH"
+    },
+    {
+      "ownModel": "FCM11SRWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Frigidaire",
+      "competitorModel": "EFRF1005",
+      "channel": "Lowe’s",
+      "capacityCuFt": 10.0,
+      "competitorOriginal": 699.99,
+      "competitorPrice": 509.0,
+      "ownPrice": 809.0,
+      "highlights": "1.门型：单门上掀盖×1 · 2.温控方式：外置机械旋钮，带电源指示灯 · 3.把手：一体式把手×1 · 4.食品筐：乙烯基涂层金属丝筐×1 · 5.灯：无内灯 · 6.锁：无门锁 · 7.脚轮：有调平脚 · 8.内胆：铝内胆 · 9.能耗：233 kWh/年，非 ENERGY STAR · 10.断电保温时长：未披露型号对应时长",
+      "conclusion": "同日同渠道，我方高 $300.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.lowes.com/pd/Frigidaire-10-0-CU-FT-CHEST-FREEZER/5016697863"
+    },
+    {
+      "ownModel": "FCM11SRWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Frigidaire",
+      "competitorModel": "EFRF1005",
+      "channel": "Home Depot",
+      "capacityCuFt": 10.0,
+      "competitorOriginal": null,
+      "competitorPrice": 399.0,
+      "ownPrice": 791.0,
+      "highlights": "1.门型：单门上掀盖×1 · 2.温控方式：外置机械旋钮，带电源指示灯 · 3.把手：一体式把手×1 · 4.食品筐：乙烯基涂层金属丝筐×1 · 5.灯：无内灯 · 6.锁：无门锁 · 7.脚轮：有调平脚 · 8.内胆：铝内胆 · 9.能耗：233 kWh/年，非 ENERGY STAR · 10.断电保温时长：未披露型号对应时长",
+      "conclusion": "同日同渠道，我方高 $392.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.homedepot.com/p/Frigidaire-43-94-in-10-cu-ft-Manual-Defrost-Chest-Freezer-in-White-Garage-Ready-EFRF1005/328683794"
+    },
+    {
+      "ownModel": "FCM11SRWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Frigidaire",
+      "competitorModel": "EFRF1013",
+      "channel": "Lowe’s",
+      "capacityCuFt": 10.0,
+      "competitorOriginal": null,
+      "competitorPrice": 499.0,
+      "ownPrice": 809.0,
+      "highlights": "1.门型：单门上掀盖×1 · 2.温控方式：外置机械旋钮（7档）、冷藏切换未确认、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：食品筐×1 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：调平脚 · 8.内胆：铝内胆 · 9.能耗：非ENERGY STAR；233kWh/年 · 10.断电保温时长：无明确小时数",
+      "conclusion": "同日同渠道，我方高 $310.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.lowes.com/pd/Frigidaire-10-0-CU-FT-GRANITE-DESIGN-CHEST-FREEZER/5016697927"
+    },
+    {
+      "ownModel": "FCM11SRWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Frigidaire",
+      "competitorModel": "EFRF1013",
+      "channel": "Home Depot",
+      "capacityCuFt": 10.0,
+      "competitorOriginal": null,
+      "competitorPrice": 383.33,
+      "ownPrice": 791.0,
+      "highlights": "1.门型：单门上掀盖×1 · 2.温控方式：外置机械旋钮（7档）、冷藏切换未确认、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：食品筐×1 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：调平脚 · 8.内胆：铝内胆 · 9.能耗：非ENERGY STAR；233kWh/年 · 10.断电保温时长：无明确小时数",
+      "conclusion": "同日同渠道，我方高 $407.67。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.homedepot.com/p/Frigidaire-10-cu-ft-Freezer-with-Manual-Defrost-Chest-Freezer-Easy-Drain-in-Black-Garage-Ready-EFRF1013/333079538"
+    },
+    {
+      "ownModel": "FCM11SRWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Frigidaire",
+      "competitorModel": "FFCS1062AW",
+      "channel": "Frigidaire 官网",
+      "capacityCuFt": 10.0,
+      "competitorOriginal": 529.0,
+      "competitorPrice": 499.0,
+      "ownPrice": null,
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子数显，冷藏／冷冻切换，带电源指示灯、速冻和高温报警，有温控锁 · 3.把手：一体式把手×1 · 4.食品筐：塑料滑动筐×2 · 5.灯：LED 内灯 · 6.锁：无门锁 · 7.脚轮：有调平脚 · 8.内胆：材质未披露 · 9.能耗：240 kWh/年，非 ENERGY STAR · 10.断电保温时长：闭盖至少36小时",
+      "conclusion": "暂无同日同渠道的我方价格。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.frigidaire.com/en/p/kitchen/freezers/chest-freezers/FFCS1062AW"
+    },
+    {
+      "ownModel": "FCM11SRWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Frigidaire",
+      "competitorModel": "FFCS1062AW",
+      "channel": "Lowe’s",
+      "capacityCuFt": 10.0,
+      "competitorOriginal": null,
+      "competitorPrice": 449.0,
+      "ownPrice": 809.0,
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子数显，冷藏／冷冻切换，带电源指示灯、速冻和高温报警，有温控锁 · 3.把手：一体式把手×1 · 4.食品筐：塑料滑动筐×2 · 5.灯：LED 内灯 · 6.锁：无门锁 · 7.脚轮：有调平脚 · 8.内胆：材质未披露 · 9.能耗：240 kWh/年，非 ENERGY STAR · 10.断电保温时长：闭盖至少36小时",
+      "conclusion": "同日同渠道，我方高 $360.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.lowes.com/pd/Frigidaire-10-4-cu-ft-Garage-Ready-Chest-Freezer-Convertible-to-Refrigerator-White/5018565203"
+    },
+    {
+      "ownModel": "FCM11SRWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Frigidaire",
+      "competitorModel": "FFCS1062AW",
+      "channel": "Home Depot",
+      "capacityCuFt": 10.0,
+      "competitorOriginal": null,
+      "competitorPrice": 449.0,
+      "ownPrice": 791.0,
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子数显，冷藏／冷冻切换，带电源指示灯、速冻和高温报警，有温控锁 · 3.把手：一体式把手×1 · 4.食品筐：塑料滑动筐×2 · 5.灯：LED 内灯 · 6.锁：无门锁 · 7.脚轮：有调平脚 · 8.内胆：材质未披露 · 9.能耗：240 kWh/年，非 ENERGY STAR · 10.断电保温时长：闭盖至少36小时",
+      "conclusion": "同日同渠道，我方高 $342.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.homedepot.com/p/Frigidaire-10-cu-ft-Convertible-Garage-Ready-Manual-Defrost-Chest-Freezer-in-White-FFCS1062AW/339414042"
+    },
+    {
+      "ownModel": "FCM11SRWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Frigidaire",
+      "competitorModel": "FFCS1062AW",
+      "channel": "Best Buy",
+      "capacityCuFt": 10.0,
+      "competitorOriginal": null,
+      "competitorPrice": 449.99,
+      "ownPrice": 809.99,
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子数显，冷藏／冷冻切换，带电源指示灯、速冻和高温报警，有温控锁 · 3.把手：一体式把手×1 · 4.食品筐：塑料滑动筐×2 · 5.灯：LED 内灯 · 6.锁：无门锁 · 7.脚轮：有调平脚 · 8.内胆：材质未披露 · 9.能耗：240 kWh/年，非 ENERGY STAR · 10.断电保温时长：闭盖至少36小时",
+      "conclusion": "同日同渠道，我方高 $360.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.bestbuy.com/product/frigidaire-10-cu-ft-garage-ready-chest-freezer-white/J3GWPSKSZC"
+    },
+    {
+      "ownModel": "FCM16SLWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Frigidaire",
+      "competitorModel": "FFCL1562AW",
+      "channel": "Frigidaire 官网",
+      "capacityCuFt": 14.8,
+      "competitorOriginal": 799.0,
+      "competitorPrice": 699.0,
+      "ownPrice": null,
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子温控＋数字显示；速冻、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×2 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：脚轮×4 · 8.内胆：未明确材质（易清洁内胆） · 9.能耗：非ENERGY STAR；296kWh/年 · 10.断电保温时长：120h（阵容资料5天）",
+      "conclusion": "暂无同日同渠道的我方价格。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.frigidaire.com/en/p/kitchen/freezers/chest-freezers/FFCL1562AW"
+    },
+    {
+      "ownModel": "FCM16SLWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Frigidaire",
+      "competitorModel": "FFCL1562AW",
+      "channel": "Lowe’s",
+      "capacityCuFt": 14.8,
+      "competitorOriginal": null,
+      "competitorPrice": 798.55,
+      "ownPrice": 899.0,
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子温控＋数字显示；速冻、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×2 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：脚轮×4 · 8.内胆：未明确材质（易清洁内胆） · 9.能耗：非ENERGY STAR；296kWh/年 · 10.断电保温时长：120h（阵容资料5天）",
+      "conclusion": "同日同渠道，我方高 $100.45。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.lowes.com/pd/Frigidaire-15-cu-ft-Garage-Ready-Chest-Freezer-Convertible-to-Refrigerator-White/5022916076?idProductFound=false&idExtracted=true"
+    },
+    {
+      "ownModel": "FCM16SLWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Frigidaire",
+      "competitorModel": "FFCL1562AW",
+      "channel": "Home Depot",
+      "capacityCuFt": 14.8,
+      "competitorOriginal": null,
+      "competitorPrice": 699.0,
+      "ownPrice": 881.0,
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子温控＋数字显示；速冻、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×2 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：脚轮×4 · 8.内胆：未明确材质（易清洁内胆） · 9.能耗：非ENERGY STAR；296kWh/年 · 10.断电保温时长：120h（阵容资料5天）",
+      "conclusion": "同日同渠道，我方高 $182.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.homedepot.com/p/Frigidaire-15-cu-ft-Convertible-Garage-Ready-Manual-Defrost-Chest-Freezer-in-White-with-Freeze-Boost-FFCL1562AW/340917630"
+    },
+    {
+      "ownModel": "FCM16SLWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Frigidaire",
+      "competitorModel": "FFCL1562AW",
+      "channel": "Best Buy",
+      "capacityCuFt": 14.8,
+      "competitorOriginal": null,
+      "competitorPrice": 699.99,
+      "ownPrice": 899.99,
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子温控＋数字显示；速冻、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×2 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：脚轮×4 · 8.内胆：未明确材质（易清洁内胆） · 9.能耗：非ENERGY STAR；296kWh/年 · 10.断电保温时长：120h（阵容资料5天）",
+      "conclusion": "同日同渠道，我方高 $200.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.bestbuy.com/product/frigidaire-15-cu-ft-convertible-garage-ready-chest-freezer-white/J3GWPSKSH2"
+    },
+    {
+      "ownModel": "FCM22DLWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Frigidaire",
+      "competitorModel": "FFCL2062AW",
+      "channel": "Frigidaire 官网",
+      "capacityCuFt": 19.8,
+      "competitorOriginal": 1149.0,
+      "competitorPrice": 999.0,
+      "ownPrice": null,
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子温控＋数字显示；速冻、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×2 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：脚轮×4 · 8.内胆：未明确材质（易清洁内胆） · 9.能耗：非ENERGY STAR；361kWh/年 · 10.断电保温时长：120h（阵容资料5天）",
+      "conclusion": "暂无同日同渠道的我方价格。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.frigidaire.com/en/p/kitchen/freezers/chest-freezers/FFCL2062AW"
+    },
+    {
+      "ownModel": "FCM22DLWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Frigidaire",
+      "competitorModel": "FFCL2062AW",
+      "channel": "Lowe’s",
+      "capacityCuFt": 19.8,
+      "competitorOriginal": null,
+      "competitorPrice": 999.0,
+      "ownPrice": 1169.0,
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子温控＋数字显示；速冻、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×2 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：脚轮×4 · 8.内胆：未明确材质（易清洁内胆） · 9.能耗：非ENERGY STAR；361kWh/年 · 10.断电保温时长：120h（阵容资料5天）",
+      "conclusion": "同日同渠道，我方高 $170.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.lowes.com/pd/Frigidaire-20-cu-ft-Garage-Ready-Chest-Freezer-Convertible-to-Refrigerator-White/5022898472?idProductFound=false&idExtracted=true"
+    },
+    {
+      "ownModel": "FCM22DLWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Frigidaire",
+      "competitorModel": "FFCL2062AW",
+      "channel": "Home Depot",
+      "capacityCuFt": 19.8,
+      "competitorOriginal": null,
+      "competitorPrice": 999.0,
+      "ownPrice": 1151.0,
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子温控＋数字显示；速冻、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×2 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：脚轮×4 · 8.内胆：未明确材质（易清洁内胆） · 9.能耗：非ENERGY STAR；361kWh/年 · 10.断电保温时长：120h（阵容资料5天）",
+      "conclusion": "同日同渠道，我方高 $152.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.homedepot.com/p/Frigidaire-20-cu-ft-Convertible-Garage-Ready-Manual-Defrost-Chest-Freezer-in-White-with-Freeze-Boost-FFCL2062AW/340917631"
+    },
+    {
+      "ownModel": "FCM22DLWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Frigidaire",
+      "competitorModel": "FFCL2062AW",
+      "channel": "Best Buy",
+      "capacityCuFt": 19.8,
+      "competitorOriginal": null,
+      "competitorPrice": 999.99,
+      "ownPrice": 1169.99,
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子温控＋数字显示；速冻、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×2 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：脚轮×4 · 8.内胆：未明确材质（易清洁内胆） · 9.能耗：非ENERGY STAR；361kWh/年 · 10.断电保温时长：120h（阵容资料5天）",
+      "conclusion": "同日同渠道，我方高 $170.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.bestbuy.com/product/frigidaire-20-cu-ft-convertible-garage-ready-chest-freezer-white/J3GWPSKSHP/sku/6672082"
+    },
+    {
+      "ownModel": "FCM22DLWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Frigidaire",
+      "competitorModel": "FFCL2562AW",
+      "channel": "Frigidaire 官网",
+      "capacityCuFt": 24.9,
+      "competitorOriginal": 1249.0,
+      "competitorPrice": 1099.0,
+      "ownPrice": null,
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子温控＋数字显示；速冻、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×2，独立隔断未披露 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：脚轮×6 · 8.内胆：未明确材质（易清洁内胆） · 9.能耗：非ENERGY STAR；425kWh/年 · 10.断电保温时长：120h（阵容资料5天）",
+      "conclusion": "暂无同日同渠道的我方价格。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.frigidaire.com/en/p/kitchen/freezers/chest-freezers/FFCL2562AW"
+    },
+    {
+      "ownModel": "FCM22DLWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Frigidaire",
+      "competitorModel": "FFCL2562AW",
+      "channel": "Lowe’s",
+      "capacityCuFt": 24.9,
+      "competitorOriginal": null,
+      "competitorPrice": null,
+      "ownPrice": null,
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子温控＋数字显示；速冻、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×2，独立隔断未披露 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：脚轮×6 · 8.内胆：未明确材质（易清洁内胆） · 9.能耗：非ENERGY STAR；425kWh/年 · 10.断电保温时长：120h（阵容资料5天）",
+      "conclusion": "原表标注停售，未进行比价。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.lowes.com/pd/Frigidaire-25-cu-ft-Garage-Ready-Chest-Freezer-Convertible-to-Refrigerator-White/5018565197"
+    },
+    {
+      "ownModel": "FCM22DLWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Frigidaire",
+      "competitorModel": "FFCL2562AW",
+      "channel": "Home Depot",
+      "capacityCuFt": 24.9,
+      "competitorOriginal": null,
+      "competitorPrice": 1099.0,
+      "ownPrice": 1151.0,
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子温控＋数字显示；速冻、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×2，独立隔断未披露 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：脚轮×6 · 8.内胆：未明确材质（易清洁内胆） · 9.能耗：非ENERGY STAR；425kWh/年 · 10.断电保温时长：120h（阵容资料5天）",
+      "conclusion": "同日同渠道，我方高 $52.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.homedepot.com/p/Frigidaire-25-cu-ft-Convertible-Garage-Ready-Manual-Defrost-Chest-Freezer-in-White-with-Freeze-Boost-FFCL2562AW/340917634"
+    },
+    {
+      "ownModel": "FCM22DLWW",
+      "date": "2026-11-23",
+      "competitorBrand": "Frigidaire",
+      "competitorModel": "FFCL2562AW",
+      "channel": "Best Buy",
+      "capacityCuFt": 24.9,
+      "competitorOriginal": null,
+      "competitorPrice": 1099.99,
+      "ownPrice": 1169.99,
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置电子温控＋数字显示；速冻、支持整柜冷藏／冷冻切换、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：塑料食品筐×2，独立隔断未披露 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：脚轮×6 · 8.内胆：未明确材质（易清洁内胆） · 9.能耗：非ENERGY STAR；425kWh/年 · 10.断电保温时长：120h（阵容资料5天）",
+      "conclusion": "同日同渠道，我方高 $70.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.bestbuy.com/product/frigidaire-25-cu-ft-convertible-garage-ready-chest-freezer-white/J3GWPSKSHT/sku/6672078"
+    },
+    {
+      "ownModel": "FCM11SRWW",
+      "date": "2026-11-23",
+      "competitorBrand": "INSIGNIA",
+      "competitorModel": "NS-CZ104WH27",
+      "channel": "Best Buy",
+      "capacityCuFt": 10.4,
+      "competitorOriginal": 449.99,
+      "competitorPrice": 279.99,
+      "ownPrice": 809.99,
+      "highlights": "1.门型：单门上掀盖×1，带平衡盖 · 2.温控方式：外置机械旋钮，带电源指示灯 · 3.把手：嵌入式把手×1 · 4.食品筐：金属丝筐×2 · 5.灯：LED 内灯 · 6.锁：无门锁 · 7.脚轮：有调平脚 · 8.内胆：材质未披露 · 9.能耗：240 kWh/年，非 ENERGY STAR · 10.断电保温时长：未披露型号对应时长",
+      "conclusion": "同日同渠道，我方高 $530.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.bestbuy.com/product/insignia-10-4-cu-ft-manual-defrost-garage-ready-chest-freezer-white/J2FPJK96JW/sku/6675762"
+    },
+    {
+      "ownModel": "FCM11SRWW",
+      "date": "2026-11-23",
+      "competitorBrand": "INSIGNIA",
+      "competitorModel": "NS-CZ10WH26L",
+      "channel": "Best Buy",
+      "capacityCuFt": 10.4,
+      "competitorOriginal": 479.99,
+      "competitorPrice": 299.99,
+      "ownPrice": 809.99,
+      "highlights": "1.门型：单门上掀盖×1 · 2.温控方式：外置机械旋钮，冷藏／冷冻切换，带电源指示灯 · 3.把手：嵌入式把手×1 · 4.食品筐：可提取塑料筐×1 · 5.灯：LED 内灯 · 6.锁：无门锁 · 7.脚轮：调平脚×2 · 8.内胆：材质未披露 · 9.能耗：240 kWh/年，非 ENERGY STAR · 10.断电保温时长：未披露型号对应时长",
+      "conclusion": "同日同渠道，我方高 $510.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.bestbuy.com/product/insignia-10-4-cu-ft-garage-ready-chest-freezer-white/J2FPJK9PJZ"
+    },
+    {
+      "ownModel": "FCM16SLWW",
+      "date": "2026-11-23",
+      "competitorBrand": "INSIGNIA",
+      "competitorModel": "NS-CZ131WH27",
+      "channel": "Best Buy",
+      "capacityCuFt": 13.1,
+      "competitorOriginal": 599.99,
+      "competitorPrice": 349.99,
+      "ownPrice": 899.99,
+      "highlights": "1.门型：单门上掀盖×1，平衡盖 · 2.温控方式：外置机械旋钮、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：金属丝食品筐×2 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：脚轮×4 · 8.内胆：未明确材质 · 9.能耗：非ENERGY STAR；274kWh/年 · 10.断电保温时长：无明确小时数",
+      "conclusion": "同日同渠道，我方高 $550.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.bestbuy.com/product/insignia-13-1-cu-ft-manual-defrost-garage-ready-chest-freezer-white/J2FPJK96C7/sku/6675768"
+    },
+    {
+      "ownModel": "FCM16SLWW",
+      "date": "2026-11-23",
+      "competitorBrand": "INSIGNIA",
+      "competitorModel": "NS-CZ14WH2",
+      "channel": "Best Buy",
+      "capacityCuFt": 14.0,
+      "competitorOriginal": 749.99,
+      "competitorPrice": 359.99,
+      "ownPrice": 899.99,
+      "highlights": "1.门型：单门上掀盖×1 · 2.温控方式：外置机械旋钮，带电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：金属丝筐×3 · 5.灯：LED 内灯 · 6.锁：有实体门锁，配钥匙 · 7.脚轮：有调平脚 · 8.内胆：铝内胆 · 9.能耗：282 kWh/年，非 ENERGY STAR · 10.断电保温时长：未披露型号对应时长",
+      "conclusion": "同日同渠道，我方高 $540.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.bestbuy.com/product/insignia-14-0-cu-ft-garage-ready-chest-freezer-white/J2FPJKY9X5"
+    },
+    {
+      "ownModel": "FCM16SLWW",
+      "date": "2026-11-23",
+      "competitorBrand": "INSIGNIA",
+      "competitorModel": "NS-CZ156WH27",
+      "channel": "Best Buy",
+      "capacityCuFt": 15.6,
+      "competitorOriginal": 799.99,
+      "competitorPrice": 449.99,
+      "ownPrice": 899.99,
+      "highlights": "1.门型：单门上掀盖×1，平衡盖 · 2.温控方式：外置电子按键；速冻／面板锁、电源指示灯 · 3.把手：外置把手×1 · 4.食品筐：金属丝食品筐×3 · 5.灯：LED内灯 · 6.锁：有门锁 · 7.脚轮：脚轮×4 · 8.内胆：未明确材质 · 9.能耗：非ENERGY STAR；306kWh/年 · 10.断电保温时长：无明确小时数",
+      "conclusion": "同日同渠道，我方高 $450.00。按容量、配置及渠道建议配对，非实时报价。",
+      "link": "https://www.bestbuy.com/product/insignia-15-6-cu-ft-manual-defrost-garage-ready-chest-freezer-white/J2FPJK96CG/sku/6675764"
+    }
+  ]
+}

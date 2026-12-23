@@ -1,0 +1,258 @@
+{
+  "updatedAt": "2026-12-23T02:00:00Z",
+  "benchmarkZip": "60601 (Chicago South Loop, IL)",
+  "channels": [
+    {
+      "id": "lowes",
+      "name": "Lowe’s",
+      "shortName": "Lowe’s",
+      "logo": "assets/logos/lowes.svg",
+      "color": "#004990",
+      "website": "https://www.lowes.com/pl/Chest-freezers-Freezers-ice-makers-Appliances/4294715759",
+      "role": "核心全线渠道（GE + Hotpoint 独家主力）",
+      "carriedModels": [
+        "FCM9SRWW",
+        "FCM11SRWW",
+        "FCM16SLWW",
+        "FCM16DLWW",
+        "FCM22DLWW",
+        "HCM9QWWW",
+        "HCM9CWCD",
+        "HCM16QWWW",
+        "HCM18QWWW",
+        "HCM22QWWW"
+      ],
+      "auditDate": "2026-10-14",
+      "auditedSkus": 27,
+      "residentialSkus": 27,
+      "commercialSkus": 0,
+      "priceRange": [
+        299,
+        2340
+      ],
+      "medianPrice": 665,
+      "promoMechanics": [
+        "常态化单品直降（如降 $50–$110），常在页面标注具体结束日（如 Dec 23）",
+        "部分大容量型号触发 Get Pricing & Availability 邮编门控，须定位至具体门店/ZIP 60601 核价",
+        "Hotpoint 5 款全系（8.8–21.7 ft³，含迷彩款 HCM9CWCD）为核心独家/主力承接渠道",
+        "Lowe’s 信用卡 5% 折扣或满额分期不计入单机实售比价口径"
+      ],
+      "topBrands": [
+        [
+          "GE / Hotpoint",
+          10
+        ],
+        [
+          "Whirlpool",
+          5
+        ],
+        [
+          "Frigidaire",
+          5
+        ],
+        [
+          "Midea",
+          4
+        ],
+        [
+          "Hisense / 其他",
+          3
+        ]
+      ],
+      "watchPoints": "重点盯防 Hotpoint HCM9QWWW ($299.99 爆款价位) 与 FCM16SLWW/FCM22DLWW 邮编门控展示及活动截止日切换。",
+      "recentSignals": [
+        "2026-12-21：HCM9QWWW 维持 $299.99 优惠（原价 $349），HCM16QWWW 优惠价 $629.99，HCM22QWWW 标价 $799.99。",
+        "2026-12-20：HCM22QWWW 标注优惠截至 12 月 23 日，需跟进节后价格回调。"
+      ]
+    },
+    {
+      "id": "homedepot",
+      "name": "Home Depot",
+      "shortName": "Home Depot",
+      "logo": "assets/logos/home-depot.svg",
+      "color": "#F96302",
+      "website": "https://www.homedepot.com/b/Appliances-Freezers-Chest-Freezers/GE/N-5yc1vZc3nrZlo",
+      "role": "GE 卧柜价格标杆渠道（促销力度领先）",
+      "carriedModels": [
+        "FCM9SRWW",
+        "FCM11SRWW",
+        "FCM16SLWW",
+        "FCM16DLWW",
+        "FCM22DLWW"
+      ],
+      "auditDate": "2026-10-14",
+      "auditedSkus": 115,
+      "residentialSkus": 39,
+      "commercialSkus": 76,
+      "priceRange": [
+        214.29,
+        4979
+      ],
+      "medianPrice": 1354,
+      "promoMechanics": [
+        "GE 5 款在售型号普遍执行「Buy More, Save More」多件叠加优惠（每单限 6 台）",
+        "单品页面报价常低于 Best Buy $18.99（如 FCM16SLWW $881 vs Best Buy $899.99）",
+        "家用分类 39 款 + 商用冷柜 76 款，自有品牌 Vissani（Hubspace 智能温控）在 8.8 ft³ 段形成贴身竞争",
+        "按配送邮编（ZIP 60601 South Loop）决定库存与实售价格，跨区价差需复核"
+      ],
+      "topBrands": [
+        [
+          "Cooler Depot",
+          23
+        ],
+        [
+          "Koolmore",
+          20
+        ],
+        [
+          "Elite Kitchen Supply",
+          15
+        ],
+        [
+          "Hamilton Beach",
+          8
+        ],
+        [
+          "Frigidaire",
+          7
+        ],
+        [
+          "GE",
+          5
+        ],
+        [
+          "Whirlpool",
+          5
+        ],
+        [
+          "Summit Appliance",
+          4
+        ]
+      ],
+      "watchPoints": "跟踪 Home Depot 5 款 GE 卧柜单品价与 Buy More, Save More 门槛，防范跨渠道价格击穿引发跟价压力。",
+      "recentSignals": [
+        "2026-12-21：GE 5 款全线延续促销价（FCM9SRWW $611、FCM11SRWW $791、FCM16SLWW $881、FCM16DLWW $971、FCM22DLWW $1,151）。",
+        "2026-12-20：5 款 GE 卧柜列入 Buy More, Save More 多件优惠清单，单笔限购 6 台。"
+      ]
+    },
+    {
+      "id": "bestbuy",
+      "name": "Best Buy",
+      "shortName": "Best Buy",
+      "logo": "assets/logos/best-buy.svg",
+      "color": "#0046BE",
+      "website": "https://www.bestbuy.com/site/freezers-ice-makers/chest-freezers/pcmcat302500050004.c",
+      "role": "家电专业连锁渠道（标价稳健，自有品牌 Insignia 强）",
+      "carriedModels": [
+        "FCM9SRWW",
+        "FCM11SRWW",
+        "FCM16SLWW",
+        "FCM16DLWW",
+        "FCM22DLWW"
+      ],
+      "auditDate": "2026-10-14",
+      "auditedSkus": 47,
+      "residentialSkus": 30,
+      "commercialSkus": 17,
+      "priceRange": [
+        299.99,
+        4599
+      ],
+      "medianPrice": 1059.9,
+      "promoMechanics": [
+        "以单机明码标价（.99 尾数）为主，区分历史划线价与 Comp. Value（不将 Comp. Value 视为原价）",
+        "自有品牌 Insignia 主打高性价比入门至中大容积段，Whirlpool / Frigidaire 参与高频短促",
+        "配送履约状态（如 Backordered 排期）按门店/邮编实时波动，直接影响转化率",
+        "My Best Buy 会员专享价与联名卡返现不计入公开单机成交价"
+      ],
+      "topBrands": [
+        [
+          "Koolmore",
+          17
+        ],
+        [
+          "Insignia",
+          5
+        ],
+        [
+          "GE",
+          5
+        ],
+        [
+          "Whirlpool",
+          5
+        ],
+        [
+          "Frigidaire",
+          4
+        ],
+        [
+          "Premium Levella",
+          4
+        ],
+        [
+          "VEVOR",
+          4
+        ],
+        [
+          "Maytag",
+          1
+        ]
+      ],
+      "watchPoints": "关注 FCM16SLWW 等大容积 SKU 在重点邮编的 Backordered 配送排期及与 Home Depot 的 $18.99 固定价差。",
+      "recentSignals": [
+        "2026-12-21：GE 5 款单机标价稳健（$629.99 / $809.99 / $899.99 / $989.99 / $1,169.99）。",
+        "2026-12-20：55423 邮编 FCM16SLWW 显示 Backordered 需等待排期，需核实区域仓可售库存。"
+      ]
+    },
+    {
+      "id": "ge",
+      "name": "GE 官网",
+      "shortName": "GE 官网",
+      "logo": "assets/logos/ge.svg",
+      "color": "#4F46E5",
+      "website": "https://www.geappliances.com/ge-appliances/kitchen/freezers/chest-freezers/",
+      "role": "品牌官方定价锚与规格源（MSRP & D2C）",
+      "carriedModels": [
+        "FCM9SRWW",
+        "FCM11SRWW",
+        "FCM16SLWW",
+        "FCM16DLWW",
+        "FCM22DLWW",
+        "HCM9QWWW",
+        "HCM9CWCD",
+        "HCM16QWWW",
+        "HCM18QWWW",
+        "HCM22QWWW"
+      ],
+      "auditDate": "2026-12-21",
+      "auditedSkus": 10,
+      "residentialSkus": 10,
+      "commercialSkus": 0,
+      "priceRange": [
+        349,
+        1299
+      ],
+      "medianPrice": 849,
+      "promoMechanics": [
+        "GE 品牌 5 款提供 D2C 官网直售促销价（常与 Best Buy 持平或略低 $0.99），作为全渠道定价锚",
+        "Hotpoint 5 款于 products.geappliances.com 展示厂商建议零售价（MSRP）与完整技术规格，不直接参与实售比价",
+        "官网是规格勘误（如篮数、报警方式、ENERGY STAR 年耗电量）的第一权威核对源"
+      ],
+      "topBrands": [
+        [
+          "GE",
+          5
+        ],
+        [
+          "Hotpoint",
+          5
+        ]
+      ],
+      "watchPoints": "保持官网 MSRP 与三大零售商活动价的锚定关系，及时同步规格页勘误，避免渠道端参数描述偏差导致差评。",
+      "recentSignals": [
+        "2026-12-21：GE 5 款官网促销价（$629 / $809 / $899 / $989 / $1,169）与 Hotpoint 5 款 MSRP（$349–$899）全部已核实。"
+      ]
+    }
+  ]
+}

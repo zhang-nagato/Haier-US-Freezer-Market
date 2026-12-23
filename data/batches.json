@@ -1,0 +1,24 @@
+{
+  "batches": [
+    {
+      "week": "2026-12-21",
+      "date": "2026-12-21",
+      "saved": "2026-12-21T01:05:00Z",
+      "total": 40,
+      "verified": 18,
+      "msrp": 5,
+      "pending": 17,
+      "mode": "baseline-import"
+    },
+    {
+      "week": "2026-12-14",
+      "date": "2026-12-20",
+      "saved": "2026-12-20T01:05:00Z",
+      "total": 40,
+      "verified": 22,
+      "msrp": 5,
+      "pending": 13,
+      "mode": "baseline-import"
+    }
+  ]
+}
